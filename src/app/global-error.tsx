@@ -21,7 +21,7 @@ export default function GlobalError({ error, reset }: GlobalErrorProps) {
         </h1>
         <p className="mt-4 max-w-md text-sm leading-relaxed text-[#57534e] sm:text-base">
           Hệ thống gặp lỗi ngoài dự kiến. Vui lòng thử tải lại trang hoặc quay
-          về trang chủ Xưởng Giao Diện.
+          về trang chủ Xưởng Phần Mềm.
         </p>
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
           <button

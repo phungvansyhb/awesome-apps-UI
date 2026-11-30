@@ -561,3 +561,50 @@
 - **Artifacts & Files Updated**:
   - [`aidlc-docs/audit.md`](audit.md) — Ghi nhận lịch sử commit & push.
 - **Verification & Gate Status**: Đã qua `npm run typecheck && npm run lint && npm run build` (0 lỗi, 18/18 trang tĩnh); tiến hành `git add`, `git commit`, `git push`.
+
+---
+
+## [2026-11-30T02:51:11Z] — Prompt 44: `/grill-me` SEO Improvement Discovery & `UNIT-09` Plan Alignment ("Xưởng Phần Mềm")
+- **Phase / Stage**: `INCEPTION / Stage 1.2 → 1.6 (SEO Upgrade Requirements & Gate 1 Planning)`
+- **User Input**: `"/grill-me các bước để cải thiện seo cho website"`
+- **Clarifications / Decisions** (chốt qua `/grill-me` 6 nhánh thiết kế):
+  1. **Phạm vi & Mục tiêu**: Tối ưu SEO toàn diện (`UNIT-09`) cho thương hiệu mới **Xưởng Phần Mềm** (thay cho *Xưởng Giao Diện*), kết hợp nâng cấp nội dung chuẩn SEO, ảnh OG chia sẻ, Schema JSON-LD, trang danh mục ngành hàng, FAQ và tối ưu Core Web Vitals.
+  2. **Thương hiệu & Domain**: Dùng domain Cloudflare Pages `https://xuong-phan-mem.pages.dev` (hỗ trợ ghi đè qua `NEXT_PUBLIC_SITE_URL`), đồng bộ `brandName = "Xưởng Phần Mềm"`, email/Zalo/Facebook và nhận diện toàn bộ mã nguồn sang thương hiệu mới.
+  3. **Khắc phục Thin Content trên `/templates/[slug]/`**: Giữ khung Live Preview full-screen ngay đầu trang (`100vh`), bổ sung phần **"Chi tiết mẫu, Tính năng nổi bật, Mẫu liên quan & Breadcrumb"** cuộn xuống bên dưới (kèm nút nhảy nhanh trên `PreviewToolbar`) để Googlebot đọc được nội dung HTML đầy đủ trong khi vẫn bảo toàn trải nghiệm xem thử trực tiếp.
+  4. **Social Sharing Assets (`og:image` & `twitter:image`)**: Tạo bộ ảnh OG tĩnh `1200×630` (1 ảnh cho Trang chủ + 5 ảnh riêng cho từng mẫu) và `apple-touch-icon.png` (180×180), khai báo đầy đủ trong `openGraph.images` và `twitter.images` tương thích 100% Static Export.
+  5. **Trang đích ngành hàng & FAQ**: Tạo trang danh mục chuẩn SEO `/danh-muc/[category]/` cho các ngành đang có mẫu (cập nhật `sitemap.xml` & `BreadcrumbList` + `CollectionPage` JSON-LD) và bổ sung khối **Câu hỏi thường gặp (FAQ)** + Schema `FAQPage` trên Trang chủ lẫn Trang chi tiết mẫu.
+  6. **Technical SEO & Core Web Vitals**: Hỗ trợ biến môi trường `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` (`metadata.verification.google`), tải cục bộ ảnh avatar/showcase thay cho CDN ngoài (hoặc chuẩn hóa `width`/`height` + `decoding="async"`), chuẩn hóa `lastModified` ổn định trong `sitemap.ts` và đổi tên toàn bộ copy sang **Xưởng Phần Mềm**.
+- **Artifacts & Files Updated**:
+  - [`aidlc-docs/audit.md`](audit.md) — Ghi nhận kết quả phiên `/grill-me` tối ưu SEO và kế hoạch 6 bước (`UNIT-09`).
+- **Verification & Gate Status**: Hoàn tất `/grill-me`; trình bày lộ trình các bước cải thiện SEO và chờ **Gate 1 Sign-Off** từ người dùng để bắt đầu triển khai mã nguồn.
+
+---
+
+## [2026-11-30T02:57:06Z] — Prompt 45: Execute `UNIT-09` — Comprehensive SEO Upgrade & Brand Refresh ("Xưởng Phần Mềm")
+- **Phase / Stage**: `CONSTRUCTION / UNIT-09: Comprehensive SEO & Brand Refresh`
+- **User Input**: `"approved"`
+- **Clarifications / Decisions**:
+  - Triển khai trọn vẹn 6 bước cải thiện SEO đã thống nhất qua `/grill-me` và chuyển đổi toàn bộ thương hiệu sang **Xưởng Phần Mềm** (`https://xuong-phan-mem.pages.dev`).
+  - **Thương hiệu & Technical SEO**: Cập nhật [`src/config/site.ts`](../src/config/site.ts), [`src/app/layout.tsx`](../src/app/layout.tsx) (bổ sung `openGraph.images`, `twitter.images`, `apple-touch-icon.png`, hỗ trợ `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION`), [`src/app/sitemap.ts`](../src/app/sitemap.ts) (thêm `/danh-muc/[category]/` và `SITE_LAST_MODIFIED` ổn định), và xóa sạch mọi tham chiếu thương hiệu cũ.
+  - **Tài nguyên Social & Core Web Vitals**: Tải và tối ưu cục bộ 9 ảnh avatar + 3 ảnh showcase sang WebP (`public/images/avatars/*.webp`, `public/images/showcase/*.webp`), tạo `public/apple-touch-icon.png` (180×180) và 6 ảnh Open Graph tĩnh `1200×630` (`public/og/og-home.png` + 5 ảnh từng mẫu).
+  - **Khắc phục Thin Content & Mở rộng cấu trúc SEO**: Nâng cấp [`/templates/[slug]/`](../src/app/templates/%5Bslug%5D/page.tsx) với phần chi tiết mẫu, Breadcrumb, tính năng nổi bật, đối tượng phù hợp, mẫu liên quan, FAQ & Schema JSON-LD (`SoftwareApplication`, `BreadcrumbList`, `FAQPage`); bổ sung trang danh mục chuẩn SEO [`/danh-muc/[category]/`](../src/app/danh-muc/%5Bcategory%5D/page.tsx) (`CollectionPage`, `BreadcrumbList`, `ItemList`) và khối [`FaqSection`](../src/components/gallery/FaqSection.tsx) trên Trang chủ.
+- **Artifacts & Files Updated**:
+  - Tài nguyên ảnh tĩnh: `public/apple-touch-icon.png`, `public/og/*.png` (6 file), `public/images/avatars/*.webp` (9 file), `public/images/showcase/*.webp` (3 file).
+  - Cấu hình & Dữ liệu: `src/config/site.ts`, `src/templates/types.ts`, `src/templates/registry.ts`, `src/data/faq.ts`.
+  - App Router & SEO: `src/app/layout.tsx`, `src/app/page.tsx`, `src/app/sitemap.ts`, `src/app/templates/[slug]/page.tsx`, `src/app/danh-muc/[category]/page.tsx`, `src/app/not-found.tsx`, `src/app/500/page.tsx`, `src/app/global-error.tsx`.
+  - Components & Templates: `src/components/gallery/FaqSection.tsx`, `StudioHeader.tsx`, `StudioFooter.tsx`, `AgencyHero.tsx`, `WallOfLoveSection.tsx`, `ShowcaseMarquee.tsx`, `BentoHighlightsSection.tsx`, `src/components/preview/PreviewToolbar.tsx`, `PreviewShell.tsx`, `src/templates/lumiere-noi-that/index.tsx`, `src/templates/kova-ai-saas/index.tsx`.
+  - AI-DLC Tracking: [`aidlc-docs/aidlc-state.md`](aidlc-state.md), [`aidlc-docs/audit.md`](audit.md).
+- **Verification & Gate Status**:
+  - `npm run typecheck && npm run lint && npm run build`: **PASS** (0 lỗi, xuất tĩnh **23/23 trang** thành công).
+  - Kiểm tra `src/`: **0** chuỗi thương hiệu cũ còn sót (`CLEAN_BRAND`).
+  - Kiểm tra `out/sitemap.xml`, `out/robots.txt`, `out/index.html`, `out/templates/lumiere-noi-that/index.html`, `out/danh-muc/ban-le/index.html`: đầy đủ `canonical`, `og:image`, `h1_count = 1`, JSON-LD hợp lệ.
+
+---
+
+## [2026-11-30T03:00:12Z] — Prompt 46: Commit & Push `UNIT-09` Comprehensive SEO Upgrade & "Xưởng Phần Mềm" Brand Refresh
+- **Phase / Stage**: `OPERATIONS / Release Deployment`
+- **User Input**: `"ok, commit và push"`
+- **Clarifications / Decisions**: Commit toàn bộ thay đổi của `UNIT-09` (đồng bộ thương hiệu **Xưởng Phần Mềm** / `xuong-phan-mem.pages.dev`, 6 ảnh OG tĩnh `1200×630`, `apple-touch-icon.png`, trang chi tiết mẫu `/templates/[slug]/` chuẩn SEO, trang danh mục `/danh-muc/[category]/`, khối `FaqSection` + Schema `FAQPage`, ảnh WebP cục bộ tối ưu Core Web Vitals) và đẩy lên `origin/main`.
+- **Artifacts & Files Updated**:
+  - [`aidlc-docs/audit.md`](audit.md) — Ghi nhận lịch sử commit & push `UNIT-09`.
+- **Verification & Gate Status**: Đã qua `npm run typecheck && npm run lint && npm run build` (0 lỗi, 23/23 trang tĩnh); tiến hành `git add`, `git commit`, `git push`.

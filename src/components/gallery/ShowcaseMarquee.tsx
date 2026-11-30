@@ -204,9 +204,10 @@ function ShowcaseCardVisual({ block }: { block: MarqueeBlock }) {
       <div className="relative h-full w-full overflow-hidden rounded-xl">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80"
+          src={withBasePath("/images/showcase/lumiere-hero.webp")}
           alt="Không gian nội thất LUMIÈRE"
           loading="lazy"
+          decoding="async"
           className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#1A1511]/80 via-[#1A1511]/20 to-transparent" />
@@ -331,9 +332,10 @@ function ShowcaseCardVisual({ block }: { block: MarqueeBlock }) {
         <div className="relative col-span-7 overflow-hidden rounded-lg">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=700&q=80"
+            src={withBasePath("/images/showcase/lumiere-sofa.webp")}
             alt="Sofa Bouclé Atelier"
             loading="lazy"
+            decoding="async"
             className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
           />
           <span className="absolute bottom-2 left-2 rounded-full bg-white/90 px-2 py-0.5 text-[9px] font-semibold text-[#241E19]">
@@ -478,9 +480,10 @@ function ShowcaseCardVisual({ block }: { block: MarqueeBlock }) {
     <div className="relative h-full w-full overflow-hidden rounded-xl">
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80"
+        src={withBasePath("/images/showcase/lumiere-lookbook.webp")}
         alt="Lookbook kiến trúc phòng khách"
         loading="lazy"
+        decoding="async"
         className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
       />
       <div className="absolute inset-0 bg-gradient-to-r from-[#1A1511]/75 via-[#1A1511]/25 to-transparent" />

@@ -22,27 +22,28 @@ export interface SiteConfig {
 }
 
 export const siteConfig: SiteConfig = {
-  brandName: "Xưởng Giao Diện",
+  brandName: "Xưởng Phần Mềm",
   siteUrl: (
-    process.env.NEXT_PUBLIC_SITE_URL || "https://xuong-giao-dien.pages.dev"
+    process.env.NEXT_PUBLIC_SITE_URL || "https://xuong-phan-mem.pages.dev"
   ).replace(/\/+$/, ""),
-  tagline: "Tuyển tập mẫu website tương tác cho thương hiệu dẫn đầu",
+  tagline: "Tuyển tập mẫu website & phần mềm tương tác chuẩn SEO",
   description:
-    "Khám phá thư viện mẫu giao diện website được thiết kế chỉn chu theo từng ngành hàng: Bán lẻ, Landing Page SaaS, Tài liệu Kỹ thuật, Dashboard quản trị, Portfolio sáng tạo và Dịch vụ nghỉ dưỡng.",
+    "Khám phá thư viện mẫu website và giao diện phần mềm được thiết kế chỉn chu theo từng ngành hàng: Bán lẻ E-commerce, Landing Page SaaS, Portfolio sáng tạo, Nhà hàng Bistro và Giáo dục STEM.",
   locale: "vi_VN",
   contact: {
     hotline: "0901 234 567",
     hotlineHref: "tel:+84901234567",
     zaloUrl: "https://zalo.me/0901234567",
-    email: "hello@xuonggiaodien.vn",
-    facebookUrl: "https://facebook.com/xuonggiaodien",
+    email: "hello@xuongphanmem.vn",
+    facebookUrl: "https://facebook.com/xuongphanmem",
     address: "Tầng 8, Tòa nhà Sáng Tạo, Quận 1, TP. Hồ Chí Minh",
     workingHours: "Thứ 2 – Thứ 7 · 08:30 – 18:00",
   },
   navigation: [
-    { label: "Bộ sưu tập", href: "#bo-suu-tap" },
-    { label: "Điểm nổi bật", href: "#diem-noi-bat" },
-    { label: "Đánh giá", href: "#danh-gia" },
-    { label: "Liên hệ", href: "#lien-he" },
+    { label: "Bộ sưu tập", href: "/#bo-suu-tap" },
+    { label: "Điểm nổi bật", href: "/#diem-noi-bat" },
+    { label: "Đánh giá", href: "/#danh-gia" },
+    { label: "Hỏi đáp", href: "/#hoi-dap" },
+    { label: "Liên hệ", href: "/#lien-he" },
   ],
 };

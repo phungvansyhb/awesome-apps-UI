@@ -1,8 +1,11 @@
+import Link from "next/link";
 import { ArrowUpRight, Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { siteConfig } from "@/config/site";
+import { getActiveCategories } from "@/templates/registry";
 
 export function StudioFooter() {
   const { contact } = siteConfig;
+  const activeCategories = getActiveCategories();
 
   return (
     <footer
@@ -109,7 +112,23 @@ export function StudioFooter() {
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 text-xs text-stone-500 sm:flex-row sm:items-center">
+        {/* Category SEO internal links */}
+        <div className="mt-12 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-white/10 pt-6 text-xs text-stone-400">
+          <span className="font-semibold tracking-wider text-stone-500 uppercase">
+            Danh mục mẫu:
+          </span>
+          {activeCategories.map((cat) => (
+            <Link
+              key={cat.id}
+              href={`/danh-muc/${cat.id}/`}
+              className="transition-colors hover:text-white"
+            >
+              {cat.label}
+            </Link>
+          ))}
+        </div>
+
+        <div className="mt-6 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 text-xs text-stone-500 sm:flex-row sm:items-center">
           <p>
             © {new Date().getFullYear()} {siteConfig.brandName}. Bảo lưu mọi
             quyền.

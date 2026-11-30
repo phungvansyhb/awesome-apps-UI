@@ -31,6 +31,9 @@ export interface TemplateMetadata {
   bentoSpan: BentoSpan;
   featured?: boolean;
   highlights: string[];
+  ogImage?: string;
+  seoKeywords?: string[];
+  idealFor?: string[];
 }
 
 export interface TemplateRegistryEntry extends TemplateMetadata {

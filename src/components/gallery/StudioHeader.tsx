@@ -42,7 +42,7 @@ export function StudioHeader() {
               {siteConfig.brandName}
             </span>
             <span className="mt-0.5 text-[9.5px] font-semibold tracking-[0.14em] text-[var(--text-muted)] uppercase">
-              UI Studio
+              Web & App Studio
             </span>
           </span>
         </Link>

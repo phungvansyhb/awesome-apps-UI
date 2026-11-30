@@ -1,11 +1,11 @@
 # AI-DLC Workflow State Tracker (`aidlc-state.md`)
 
 ## Project Metadata
-- **Project Name**: Xưởng Giao Diện (`awesome-apps-UI` / `xuong-giao-dien.pages.dev`) — Thư viện trưng bày mẫu giao diện website tương tác cho khách hàng Agency / Freelancer
+- **Project Name**: Xưởng Phần Mềm (`awesome-apps-UI` / `xuong-phan-mem.pages.dev`) — Thư viện trưng bày mẫu giao diện website & phần mềm tương tác chuẩn SEO
 - **Project Type**: Greenfield (`Next.js 16 App Router + TypeScript + Tailwind CSS v4 + Framer Motion + Lucide Icons · Static Export`)
-- **Active Phase**: `CONSTRUCTION` (Scoped Release + `UNIT-07` & `UNIT-08` Complete)
-- **Active Stage**: `UNIT-08` Completed + `khoi-nguyen-portfolio`, `moc-bistro-nha-hang` & `axiom-lop-hoc` Added (5 Flagship Templates Live)
-- **Last Updated**: `2026-11-27T09:46:00Z`
+- **Active Phase**: `CONSTRUCTION` (Scoped Release + `UNIT-09` Complete)
+- **Active Stage**: `UNIT-09` Completed — Comprehensive SEO Upgrade & Brand Refresh (`Xưởng Phần Mềm`, `23/23` Static Pages)
+- **Last Updated**: `2026-11-30T02:57:00Z`
 
 ---
 
@@ -27,9 +27,10 @@
 - [ ] **`UNIT-04`**: *(Tạm hoãn)* Flagship Templates Batch 2 — Technical Docs (`vietcloud-docs`) & Dashboard Analytics (`pulse-bi-dashboard`)
 - [ ] **`UNIT-05`**: *(Tạm hoãn)* Flagship Templates Batch 3 — Portfolio Creative (`son-ha-studio`) & Dịch vụ / Hospitality (`an-nhien-resort`)
 - [x] **`UNIT-06`**: Polish, Responsive QA & Static Export Verification (Root + Subpath `NEXT_PUBLIC_BASE_PATH=/awesome-apps-UI` + 8/8 Unsplash HTTP 200)
-- [x] **`UNIT-07`**: Brand Refresh (**Xưởng Giao Diện**) & Shadcn-Studio-Inspired Showcase Upgrades (Light/Dark Mode Toggle, Dual-Row Showcase Marquee, Visual Bento Highlights + Interactive Color Customizer, Vertical Wall of Love & Hero Animated Counters)
+- [x] **`UNIT-07`**: Brand Refresh & Shadcn-Studio-Inspired Showcase Upgrades (Light/Dark Mode Toggle, Dual-Row Showcase Marquee, Visual Bento Highlights, Vertical Wall of Love & Hero Animated Counters)
 - [x] **`UNIT-08`**: Technical SEO Foundation & Branded Error Pages (`sitemap.xml`, `robots.txt`, `manifest.webmanifest`, `icon.svg`, JSON-LD, canonical URLs, `not-found.tsx`, `error.tsx`, `global-error.tsx`, `/500/`)
-- [x] **Full Build & Verification**: `npm run typecheck && npm run lint && npm run build`
+- [x] **`UNIT-09`**: Comprehensive SEO Upgrade & Brand Refresh to **Xưởng Phần Mềm** (`xuong-phan-mem.pages.dev`, 6 static OG images `1200×630`, `apple-touch-icon.png`, rich `/templates/[slug]/` SEO detail + Breadcrumb + `SoftwareApplication` JSON-LD, `/danh-muc/[category]/` landing pages, `FaqSection` + `FAQPage` Schema, local WebP avatars/showcase & Google Search Console env support)
+- [x] **Full Build & Verification**: `npm run typecheck && npm run lint && npm run build` (`23/23` Static Pages)
 
 ---
 

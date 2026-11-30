@@ -8,7 +8,7 @@ import { siteConfig } from "@/config/site";
 export const metadata: Metadata = {
   title: "500 — Sự cố hệ thống tạm thời",
   description:
-    "Hệ thống đang gặp sự cố tạm thời. Vui lòng quay lại trang chủ Xưởng Giao Diện hoặc liên hệ hỗ trợ.",
+    "Hệ thống đang gặp sự cố tạm thời. Vui lòng quay lại trang chủ Xưởng Phần Mềm hoặc liên hệ hỗ trợ.",
   robots: {
     index: false,
     follow: false,

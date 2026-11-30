@@ -30,7 +30,7 @@ export function BentoHighlightsSection() {
       {/* Section Heading aligned to main container */}
       <div className="mx-auto max-w-[1200px] px-5 pb-10 sm:px-8 sm:pb-12">
         <p className="text-[11px] font-semibold tracking-[0.14em] text-[var(--text-muted)] uppercase">
-          Điểm khác biệt tại Xưởng Giao Diện
+          Điểm khác biệt tại Xưởng Phần Mềm
         </p>
         <h2 className="mt-2 max-w-2xl text-3xl font-bold tracking-tight text-[var(--text-primary)] sm:text-4xl">
           Minh bạch giá trị bằng con số, không phải lời hứa chung chung.
@@ -92,12 +92,12 @@ export function BentoHighlightsSection() {
             </div>
           </div>
 
-          {/* Right Column: Xuong Giao Dien */}
+          {/* Right Column: Xuong Phan Mem */}
           <div className="flex flex-col justify-between px-6 py-10 sm:px-10 sm:py-12 lg:border-r lg:border-dashed lg:border-[var(--border-subtle)]">
             <div>
               <div className="flex items-center gap-2 text-xs font-semibold text-[var(--text-primary)]">
                 <Sparkles className="h-4 w-4 text-[var(--accent-highlight)]" />
-                <span>Triển khai tại Xưởng Giao Diện</span>
+                <span>Triển khai tại Xưởng Phần Mềm</span>
               </div>
 
               <p className="mt-7 text-[11px] font-semibold tracking-[0.12em] text-[var(--text-muted)] uppercase">

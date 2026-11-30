@@ -37,8 +37,9 @@ export const metadata: Metadata = {
   },
   description: siteConfig.description,
   keywords: [
-    "Xưởng Giao Diện",
+    "Xưởng Phần Mềm",
     "mẫu website đẹp",
+    "thiết kế website chuẩn SEO",
     "template website tiếng Việt",
     "thiết kế website bán lẻ",
     "landing page SaaS",
@@ -49,6 +50,13 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
+  icons: {
+    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+  },
+  verification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+    ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
+    : undefined,
   robots: {
     index: true,
     follow: true,
@@ -67,11 +75,20 @@ export const metadata: Metadata = {
     siteName: siteConfig.brandName,
     locale: siteConfig.locale,
     type: "website",
+    images: [
+      {
+        url: "/og/og-home.png",
+        width: 1200,
+        height: 630,
+        alt: `${siteConfig.brandName} — ${siteConfig.tagline}`,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: `${siteConfig.brandName} — ${siteConfig.tagline}`,
     description: siteConfig.description,
+    images: ["/og/og-home.png"],
   },
 };
 

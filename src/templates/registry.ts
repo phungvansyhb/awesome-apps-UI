@@ -82,6 +82,17 @@ export const TEMPLATE_REGISTRY: TemplateRegistryEntry[] = [
       "Chọn biến thể màu/gỗ ngay trên thẻ sản phẩm",
       "Xem nhanh chi tiết & Giỏ hàng Drawer tự tính tổng VND",
     ],
+    ogImage: "/og/lumiere-noi-that.png",
+    seoKeywords: [
+      "mẫu website nội thất",
+      "template bán lẻ e-commerce",
+      "website cửa hàng nội thất Bắc Âu",
+    ],
+    idealFor: [
+      "Showroom & thương hiệu nội thất cao cấp",
+      "Cửa hàng thời trang, mỹ phẩm & decor",
+      "Doanh nghiệp bán lẻ cần giỏ hàng tối ưu chuyển đổi",
+    ],
     Component: LumiereNoiThatTemplate,
   },
   {
@@ -102,6 +113,17 @@ export const TEMPLATE_REGISTRY: TemplateRegistryEntry[] = [
       "Bảng điều khiển mô phỏng 3 quy trình AI trực tiếp",
       "Công tắc bảng giá Tháng / Năm tiết kiệm 20%",
       "Hệ thống câu hỏi thường gặp Accordion mượt mà",
+    ],
+    ogImage: "/og/kova-ai-saas.png",
+    seoKeywords: [
+      "mẫu landing page SaaS",
+      "template website AI B2B",
+      "thiết kế landing page phần mềm",
+    ],
+    idealFor: [
+      "Startup AI & phần mềm B2B (SaaS)",
+      "Công ty công nghệ giới thiệu sản phẩm mới",
+      "Nền tảng cần bảng giá Tháng/Năm & đăng ký dùng thử",
     ],
     Component: KovaAiSaasTemplate,
   },
@@ -124,6 +146,17 @@ export const TEMPLATE_REGISTRY: TemplateRegistryEntry[] = [
       "Bưu thiếp 'Thư gửi ngày mai' tương tác — lật thư, viết thử & đóng dấu niêm phong",
       "Lọc tác phẩm, tab hành trình & khung đọc trích đoạn sách/tiểu luận trực tiếp",
     ],
+    ogImage: "/og/khoi-nguyen-portfolio.png",
+    seoKeywords: [
+      "mẫu website portfolio cá nhân",
+      "template portfolio sáng tạo",
+      "website tác giả và giám đốc sáng tạo",
+    ],
+    idealFor: [
+      "Giám đốc sáng tạo, tác giả & diễn giả",
+      "Kiến trúc sư, nhiếp ảnh gia & studio thiết kế",
+      "Chuyên gia tư vấn xây dựng thương hiệu cá nhân",
+    ],
     Component: KhoiNguyenPortfolioTemplate,
   },
   {
@@ -144,6 +177,17 @@ export const TEMPLATE_REGISTRY: TemplateRegistryEntry[] = [
       "Trình chọn 4 đĩa món chụp từ trên cao xoay chuyển mượt trên Hero kèm nhận xét đồng bộ",
       "Thực đơn lọc danh mục & Giỏ đặt món Drawer tính tổng tiền VND trực tiếp",
       "Ưu đãi áp dụng nhanh vào biểu mẫu đặt bàn chọn ngày, giờ, khu vực ngồi & mã giữ bàn",
+    ],
+    ogImage: "/og/moc-bistro-nha-hang.png",
+    seoKeywords: [
+      "mẫu website nhà hàng bistro",
+      "template đặt bàn nhà hàng trực tuyến",
+      "thiết kế website ẩm thực F&B",
+    ],
+    idealFor: [
+      "Nhà hàng Bistro, Fine Dining & Quán Café",
+      "Thương hiệu F&B cần đặt bàn & đặt món online",
+      "Khách sạn, resort & dịch vụ hospitality",
     ],
     Component: MocBistroTemplate,
   },
@@ -166,6 +210,17 @@ export const TEMPLATE_REGISTRY: TemplateRegistryEntry[] = [
       "Kéo thanh tham số A, ω, φ, θ, L, r đổi công thức & đường cong theo thời gian thực",
       "Lọc chủ đề STEM, đề cương khóa học mở rộng, chế độ trường học & học phí Tháng/Năm",
     ],
+    ogImage: "/og/axiom-lop-hoc.png",
+    seoKeywords: [
+      "mẫu website giáo dục lớp học",
+      "template nền tảng học trực tuyến STEM",
+      "thiết kế website trung tâm đào tạo",
+    ],
+    idealFor: [
+      "Trung tâm đào tạo Toán, Lý & STEM",
+      "Nền tảng EdTech & khóa học trực tuyến",
+      "Trường học, giảng viên & lớp học tương tác",
+    ],
     Component: AxiomClassroomTemplate,
   },
 ];
@@ -183,6 +238,18 @@ export function getTemplatesByCategory(
     return TEMPLATE_REGISTRY;
   }
   return TEMPLATE_REGISTRY.filter((item) => item.category === category);
+}
+
+export function getCategoryById(
+  categoryId: string
+): TemplateCategory | undefined {
+  return TEMPLATE_CATEGORIES.find((cat) => cat.id === categoryId);
+}
+
+export function getActiveCategories(): TemplateCategory[] {
+  return TEMPLATE_CATEGORIES.filter(
+    (cat) => getTemplatesByCategory(cat.id).length > 0
+  );
 }
 
 export function getCategoryLabel(categoryId: TemplateCategoryId): string {

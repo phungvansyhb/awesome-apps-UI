@@ -66,9 +66,9 @@ export function PreviewToolbar({
         <div className="hidden h-4 w-px bg-white/15 sm:block" />
 
         <div className="flex min-w-0 items-baseline gap-2">
-          <h1 className="truncate text-sm font-semibold tracking-tight text-white">
+          <span className="truncate text-sm font-semibold tracking-tight text-white">
             {name}
-          </h1>
+          </span>
           <span className="hidden truncate text-xs text-stone-400 md:inline">
             {categoryLabel}
           </span>
@@ -150,6 +150,15 @@ export function PreviewToolbar({
             )}
           </div>
         )}
+
+        <a
+          id="preview-details-jump-btn"
+          href="#chi-tiet-mau"
+          title="Xem thông tin chi tiết & tính năng mẫu"
+          className="hidden h-8 items-center gap-1.5 rounded-full border border-white/15 bg-white/5 px-3 text-xs font-medium text-stone-200 transition-colors hover:border-white/30 hover:bg-white/10 hover:text-white sm:inline-flex"
+        >
+          <span>Chi tiết</span>
+        </a>
 
         <button
           id="preview-fullscreen-btn"

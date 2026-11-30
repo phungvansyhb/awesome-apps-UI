@@ -9,6 +9,7 @@ import {
   useReducedMotion,
 } from "framer-motion";
 import { ArrowDownRight, ArrowUpRight } from "lucide-react";
+import { withBasePath } from "@/lib/paths";
 
 interface AgencyHeroProps {
   templateCount: number;
@@ -21,19 +22,19 @@ const ROTATE_INTERVAL_MS = 4200;
 const TRUSTED_AVATARS = [
   {
     name: "Minh Hoàng",
-    src: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&h=200&q=80",
+    src: withBasePath("/images/avatars/minh-hoang.webp"),
   },
   {
     name: "Thu Lan",
-    src: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&h=200&q=80",
+    src: withBasePath("/images/avatars/thu-lan.webp"),
   },
   {
     name: "Quốc Khánh",
-    src: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&h=200&q=80",
+    src: withBasePath("/images/avatars/quoc-khanh.webp"),
   },
   {
     name: "Phương Nhi",
-    src: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&h=200&q=80",
+    src: withBasePath("/images/avatars/phuong-nhi.webp"),
   },
 ];
 
@@ -163,7 +164,7 @@ export function AgencyHero({ templateCount }: AgencyHeroProps) {
           transition={{ duration: 0.55, ease: EASE_EDITORIAL }}
           className="mb-9 flex flex-wrap items-center justify-between gap-3 border-b border-[var(--border-subtle)] pb-4 text-[11px] font-semibold tracking-[0.14em] text-[var(--text-muted)] uppercase"
         >
-          <span>Xưởng Giao Diện · Thư viện tuyển chọn 2026</span>
+          <span>Xưởng Phần Mềm · Thư viện tuyển chọn 2026</span>
           <span>Thiết kế tương tác · Xem trực tiếp đa thiết bị</span>
         </motion.div>
 
@@ -222,6 +223,7 @@ export function AgencyHero({ templateCount }: AgencyHeroProps) {
                     width={32}
                     height={32}
                     loading="eager"
+                    decoding="async"
                     className="h-8 w-8 shrink-0 rounded-full border-2 border-[var(--bg-canvas)] object-cover"
                   />
                 ))}

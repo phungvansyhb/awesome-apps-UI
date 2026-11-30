@@ -68,7 +68,7 @@ export function PreviewShell({
   const isFramedDevice = !isFullscreen && viewport !== "desktop";
 
   return (
-    <div className="flex h-screen w-screen flex-col overflow-hidden bg-[#18181B]">
+    <div className="flex h-[100dvh] w-full flex-col overflow-hidden bg-[#18181B]">
       {!isFullscreen && (
         <PreviewToolbar
           slug={slug}

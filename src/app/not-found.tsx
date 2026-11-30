@@ -7,7 +7,7 @@ import { StudioHeader } from "@/components/gallery/StudioHeader";
 export const metadata: Metadata = {
   title: "404 — Không tìm thấy trang",
   description:
-    "Trang bạn đang tìm không tồn tại hoặc đã được di chuyển. Quay về Xưởng Giao Diện để khám phá bộ sưu tập mẫu website tương tác.",
+    "Trang bạn đang tìm không tồn tại hoặc đã được di chuyển. Quay về Xưởng Phần Mềm để khám phá bộ sưu tập mẫu website tương tác.",
   robots: {
     index: false,
     follow: true,

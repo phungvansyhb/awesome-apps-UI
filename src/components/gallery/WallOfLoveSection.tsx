@@ -1,5 +1,6 @@
 import { Star } from "lucide-react";
 import { SafeImage } from "@/components/ui/SafeImage";
+import { withBasePath } from "@/lib/paths";
 
 interface ClientReview {
   name: string;
@@ -26,8 +27,7 @@ const COLUMNS: {
         handle: "@minhhoang.home",
         role: "Nhà sáng lập",
         company: "An Mộc Home",
-        avatar:
-          "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&h=200&q=80",
+        avatar: withBasePath("/images/avatars/minh-hoang.webp"),
         quote:
           "Lần đầu đi làm web mà được bấm thử giỏ hàng, đổi màu gỗ ngay trên bản demo trước khi chốt hợp đồng. Đội ngũ làm việc rất có gu và bàn giao đúng hẹn.",
         tag: "Bán lẻ Nội thất",
@@ -37,8 +37,7 @@ const COLUMNS: {
         handle: "@phuongnhi.tea",
         role: "Chủ thương hiệu",
         company: "Lá Trà Specialty",
-        avatar:
-          "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&h=200&q=80",
+        avatar: withBasePath("/images/avatars/phuong-nhi.webp"),
         quote:
           "Không bị rối mắt như nhiều mẫu web bán sẵn khác. Khách hàng khen giao diện sạch, tải cực nhanh và đặt hàng trên điện thoại rất tiện.",
         tag: "Bán lẻ F&B",
@@ -48,8 +47,7 @@ const COLUMNS: {
         handle: "@giabao.studio",
         role: "Giám đốc sáng tạo",
         company: "Mộc Design Lab",
-        avatar:
-          "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&h=200&q=80",
+        avatar: withBasePath("/images/avatars/gia-bao.webp"),
         quote:
           "Mình dùng luôn link thư viện để gửi khách hàng chọn định hướng thiết kế trong buổi họp đầu tiên. Tiết kiệm ít nhất 1 tuần trao đổi qua lại.",
         tag: "Agency & Thiết kế",
@@ -66,8 +64,7 @@ const COLUMNS: {
         handle: "@thulan.growth",
         role: "Giám đốc Marketing",
         company: "NexaFlow VN",
-        avatar:
-          "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&h=200&q=80",
+        avatar: withBasePath("/images/avatars/thu-lan.webp"),
         quote:
           "Bản Landing Page mới giúp tỷ lệ khách để lại thông tin demo tăng hơn 35% ngay tháng đầu. Cách trình bày bảng giá và mô phỏng luồng AI cực kỳ thuyết phục.",
         tag: "Landing Page SaaS",
@@ -77,8 +74,7 @@ const COLUMNS: {
         handle: "@ducanh.dev",
         role: "Product Lead",
         company: "VinaCloud Ops",
-        avatar:
-          "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=200&h=200&q=80",
+        avatar: withBasePath("/images/avatars/duc-anh.webp"),
         quote:
           "Cấu trúc code Next.js bàn giao rất sạch, team kỹ thuật bên mình tiếp nhận và gắn API nội bộ chỉ trong một buổi chiều mà không phải đập đi viết lại.",
         tag: "Sản phẩm Công nghệ",
@@ -88,8 +84,7 @@ const COLUMNS: {
         handle: "@khanhlinh.brand",
         role: "Brand Manager",
         company: "Sora Cosmetics",
-        avatar:
-          "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=200&h=200&q=80",
+        avatar: withBasePath("/images/avatars/khanh-linh.webp"),
         quote:
           "Thích nhất chế độ xem thử Mobile trực tiếp. Đội ngũ chỉnh từng khoảng cách chữ tiếng Việt rất tinh tế, nhìn trên iPhone đẹp như app riêng.",
         tag: "Mỹ phẩm & Làm đẹp",
@@ -106,8 +101,7 @@ const COLUMNS: {
         handle: "@quockhanh.arch",
         role: "Kiến trúc sư trưởng",
         company: "K-Atelier Studio",
-        avatar:
-          "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&h=200&q=80",
+        avatar: withBasePath("/images/avatars/quoc-khanh.webp"),
         quote:
           "Rất ấn tượng ở độ chỉn chu của dấu chữ tiếng Việt và khoảng thở bố cục. Gửi link qua Zalo cho chủ đầu tư xem trên điện thoại hay máy tính đều mượt.",
         tag: "Kiến trúc & Portfolio",
@@ -117,8 +111,7 @@ const COLUMNS: {
         handle: "@haitam.retreat",
         role: "Quản lý vận hành",
         company: "Sơn Trà Retreat",
-        avatar:
-          "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&h=200&q=80",
+        avatar: withBasePath("/images/avatars/hai-tam.webp"),
         quote:
           "Chỉ cần gửi tên mẫu ưng ý trong thư viện là team tư vấn lên ngay phương án màu sắc và hình ảnh khớp 100% tinh thần khu nghỉ dưỡng.",
         tag: "Dịch vụ & Nghỉ dưỡng",
@@ -128,8 +121,7 @@ const COLUMNS: {
         handle: "@tuankiet.ecom",
         role: "Đồng sáng lập",
         company: "Lumen Audio",
-        avatar:
-          "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=200&h=200&q=80",
+        avatar: withBasePath("/images/avatars/tuan-kiet.webp"),
         quote:
           "Tốc độ tải trang thực sự khác biệt. Khách mở từ quảng cáo Facebook gần như hiện ngay lập tức, tỷ lệ thoát trang giảm rõ rệt sau khi đổi giao diện.",
         tag: "Thương mại điện tử",

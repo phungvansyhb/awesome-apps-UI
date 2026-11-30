@@ -120,3 +120,36 @@
   - `src/app/page.tsx` (JSON-LD `WebSite` + `Organization`)
   - `src/app/templates/[slug]/page.tsx` (canonical riêng từng mẫu) & `src/app/preview/[slug]/page.tsx` (`noindex, nofollow`)
 - **Verification Gate**: `npm run typecheck && npm run lint && npm run build` ✅
+
+---
+
+### [x] `UNIT-09`: Comprehensive SEO Upgrade & Brand Refresh (`Xưởng Phần Mềm`)
+- **Files**: `src/config/site.ts`, `src/app/layout.tsx`, `src/app/sitemap.ts`, `src/app/templates/[slug]/page.tsx`, `src/app/danh-muc/[category]/page.tsx`, `src/data/faq.ts`, `src/components/gallery/FaqSection.tsx`, `public/og/*.png`, `public/images/avatars/*.webp`, `public/images/showcase/*.webp`
+- **Verification Gate**: `npm run typecheck && npm run lint && npm run build` ✅ (`23/23` Static Pages)
+
+---
+
+### [x] `UNIT-10`: Brand Assets, Quiet Luxury Nail Template (`nha-nail-luxury`) & Registry Registration
+- **Files**:
+  - `public/images/nha-nail-luxury/{hero-manicure,lookbook-cateye,lookbook-pearl,spa-ritual,atelier-interior,artist-1,artist-2,artist-3}.webp`
+  - `public/og/nha-nail-luxury.png` (`1200×630`)
+  - `src/templates/nha-nail-luxury/data.ts`
+  - `src/templates/nha-nail-luxury/index.tsx`
+  - `src/templates/registry.ts`, `src/config/site.ts`, `src/app/layout.tsx`, `src/app/sitemap.ts`
+- **Key Interfaces / Contracts**:
+  - `NailShapeId`, `NailFinishId`, `NailShade`, `NailServiceItem`, `SalonBranch`, `MasterArtist`, `TryOnPreset`
+  - `computeDurationLabel(minutes: number): string` & `isSlotViable(slotTime: string, durationMinutes: number, closingHour?: number): boolean`
+- **Verification Gate**: `npm run typecheck && npm run lint && npm run build`
+
+---
+
+### [x] `UNIT-11`: Gallery Marquee, Category 2-Column Grid Fix & Dual-Mode Static Export QA
+- **Files**:
+  - `src/components/gallery/ShowcaseMarquee.tsx`
+  - `src/app/danh-muc/[category]/page.tsx`
+  - `aidlc-docs/aidlc-state.md`, `aidlc-docs/audit.md`, `aidlc-docs/construction/plans/construction-plan.md`, `aidlc-docs/operations/release-and-packaging.md`
+- **Key Interfaces / Contracts**:
+  - `getCategoryGridSlot(index: number, total: number): string`
+  - `MarqueeBlock["previewType"]` mở rộng thêm `"nail-editorial"` & `"nail-tryon"`
+- **Verification Gate**: `npm run typecheck && npm run lint && npm run build` (`25/25` Static Pages) + `NEXT_PUBLIC_BASE_PATH=/awesome-apps-UI npm run build` ✅
+

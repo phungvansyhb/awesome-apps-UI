@@ -39,6 +39,8 @@ export const metadata: Metadata = {
   keywords: [
     "Xưởng Phần Mềm",
     "mẫu website đẹp",
+    "mẫu website tiệm nail",
+    "thiết kế website nail salon luxury",
     "thiết kế website chuẩn SEO",
     "template website tiếng Việt",
     "thiết kế website bán lẻ",

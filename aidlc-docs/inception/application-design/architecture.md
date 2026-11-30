@@ -67,3 +67,11 @@ flowchart TD
 - **CSS & Scroll Isolation**: Nhờ render qua `/preview/[slug]` trong `<iframe>`, các hiệu ứng `sticky`/`fixed`, `min-h-screen`, bảng màu dark/light và media queries của từng mẫu không bao giờ xung đột với trang Gallery.
 - **Unsplash Image Fallback**: Tạo component dùng chung `SafeImage` (`src/components/ui/SafeImage.tsx`) bọc thẻ `<img>` với `loading="lazy"`, hiệu ứng fade-in khi tải xong và gradient fallback có biểu tượng tinh tế nếu URL ngoài gặp sự cố mạng.
 - **Static Export Safety**: Tuyệt đối không dùng `cookies()`, `headers()`, API routes hoặc `next/image` optimizer mặc định; toàn bộ build xuất tĩnh sang `out/`.
+
+---
+
+## 3. Delta Architecture — `nha-nail-luxury` & 6-Template Bento Grid (`UNIT-10` → `UNIT-11`)
+- **True Bento Prominence (`GalleryShowcase.tsx`)**: Đặt `nha-nail-luxury` ở `index 0` (`lg:col-span-7` Desktop) đối xứng cùng `kova-ai-saas` ở `index 1` (`lg:col-span-5 lg:row-span-2` Mobile `390px` nền tối Obsidian), giữ nguyên tương phản Dark/Light và tự khép kín hàng 4 (`axiom-lop-hoc` 7 cột + Studio CTA 5 cột).
+- **Category Grid Balancing (`src/app/danh-muc/[category]/page.tsx`)**: Bổ sung `getCategoryGridSlot(index, total)` phân bổ `7 + 5` khi có 2 mẫu (`/danh-muc/dich-vu/`) và bổ sung thẻ CTA khi số mẫu lẻ (`total % 2 === 1`) để mọi trang danh mục luôn kín `12/12` cột.
+- **Asset Isolation & Subpath Compatibility**: 8 ảnh WebP trong `public/images/nha-nail-luxury/*.webp` và OG `public/og/nha-nail-luxury.png` luôn truy cập qua `withBasePath(...)` để hoạt động chuẩn cả ở root domain lẫn `NEXT_PUBLIC_BASE_PATH=/awesome-apps-UI`.
+

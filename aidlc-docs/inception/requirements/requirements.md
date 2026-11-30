@@ -65,3 +65,29 @@
 | **Thumbnail trên Gallery** | Live Preview thu nhỏ (Scaled Iframe có lazy-load) | `FR-03`, `NFR-01` |
 | **Thương hiệu & Cấu hình** | Mặc định "Awesome UI Studio" + 1 file `src/config/site.ts` | `FR-06` |
 | **Mục tiêu Deploy** | Static Export (`output: 'export'`) cho GitHub Pages / Cloudflare Pages | `CON-02`, `CON-03`, `SC-01` |
+
+---
+
+## 6. Delta Requirements — `NHÃ — Tiệm Nail Nghệ Thuật` (`nha-nail-luxury`, `UNIT-10` → `UNIT-11`)
+
+### 6.1 Functional & Non-Functional Extensions
+- **`FR-05` (Cập nhật quy mô 6 mẫu Live hiện hành)**: Bổ sung mẫu thứ 6 vào danh mục **`dich-vu`** ("Dịch vụ / Hospitality") cùng `Mộc Bistro`: **`NHÃ — Tiệm Nail Nghệ Thuật`** (`slug: "nha-nail-luxury"`, `brandTitle: "Nhã — Tiệm Nail Nghệ Thuật & Dưỡng Tay Cao Cấp"`), phong cách **Quiet Luxury (Nền sáng)** (`#FAF6F0` / `#1D1714` / `#B68D4C`).
+- **`FR-08` (Interactive Nail Try-On Studio)**: Cho phép chọn **5 dáng móng** (*Hạnh nhân, Vuông bo góc, Nhọn nhẹ, Coffin, Tròn ngắn*), **8 sắc sơn & hiệu ứng** (*Ngọc trai, Mắt mèo từ tính, Nhũ vàng kim sa, Sơn lì rượu mận*), bật/tắt **Viền French Tip** (Vàng kim / Trắng ngà / Tắt) và đổi **3 tông da tay** trên mô hình bàn tay SVG đa lớp, kèm nút **`Áp dụng mẫu này vào lịch hẹn`**.
+- **`FR-09` (Multi-Select Service Menu & Live Estimator)**: Lọc 5 nhóm dịch vụ, chọn nhiều gói + Add-on (tháo gel, vẽ vàng lá...), tự cộng dồn tổng thời gian (phút/giờ) và tổng VND qua thanh tóm tắt nổi & Drawer.
+- **`FR-10` (VIP Salon Booking & Appointment Pass)**: Chọn **3 chi nhánh**, **3 Master Artist** (hoặc tiệm sắp xếp), ngày & khung giờ trống (tự tính giờ ra dự kiến, khóa slot vượt `21:00`), xuất **Thẻ Hẹn VIP** kèm mã hẹn `NHA-XXXX` và nút sao chép mã.
+- **`FR-11` (Gallery Prominence, Dual-Row Marquee & Category 2-Col Grid Fix)**: Đặt `nha-nail-luxury` ở vị trí `#1` (`index 0`, `lg:col-span-7`) đầu lưới True Bento giữ tương phản Dark/Light với `KOVA AI`; thay 2 thẻ `LUMIÈRE` trùng lặp trong `ShowcaseMarquee` bằng 2 thẻ `NHÃ`; sửa lưới `/danh-muc/[category]/` để `dich-vu` (2 mẫu) hiển thị cân đối `7 + 5 = 12` cột và các danh mục 1 mẫu kèm thẻ CTA.
+- **`NFR-06` (Local WebP & Static OG)**: Toàn bộ ảnh trong mẫu dùng WebP cục bộ (`public/images/nha-nail-luxury/*.webp` qua `withBasePath`) và `public/og/nha-nail-luxury.png` (`1200×630`).
+- **`NFR-07` & `NFR-08`**: Thuần React 19 (không `Math.random()` / `Date.now()` trong render), responsive sạch ở `390px` (`overflow-x-hidden`).
+- **`EX-04`**: Không tích hợp thanh toán cổng online, SMS OTP hay CRM backend; mô phỏng lịch trống và mã hẹn phía client.
+- **`SC-03` & `SC-04`**: `npm run typecheck && npm run lint && npm run build` xuất sạch **25/25 trang tĩnh** trong `out/`; build subpath `NEXT_PUBLIC_BASE_PATH=/awesome-apps-UI` sạch 0 link gãy; `/danh-muc/dich-vu/` lấp kín `12/12` cột.
+
+### 6.2 Clarified Decisions Log (`/grill-me` — Nail Luxury)
+
+| Chủ đề | Quyết định đã chốt | Yêu cầu tác động |
+| :--- | :--- | :--- |
+| **Danh mục (`A1`)** | Gộp vào `dich-vu` ("Dịch vụ / Hospitality") cùng `Mộc Bistro` | `FR-05`, `FR-11`, `SC-04` |
+| **Tên thương hiệu (`A2`)** | **`NHÃ — Tiệm Nail Nghệ Thuật`** (`nha-nail-luxury`) | `FR-05`, `NFR-06` |
+| **Bảng màu (`A3`)** | **Quiet Luxury (Nền sáng)**: `#FAF6F0` / `#1D1714` / `#B68D4C` | `FR-05`, `ui-design.md` |
+| **Tính năng Flagship (`A4`)** | Thử dáng & màu sơn SVG + Menu đa dịch vụ tính giờ & VND + Đặt lịch chọn thợ & khung giờ | `FR-08`, `FR-09`, `FR-10`, `EX-04` |
+| **Vị trí Trang chủ (`A5`)** | Vị trí `#1` đầu lưới Bento (`index 0`, `7 cột`) + 2 thẻ trên `ShowcaseMarquee` | `FR-11`, `SC-04` |
+

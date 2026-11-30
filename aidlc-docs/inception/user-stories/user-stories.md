@@ -66,3 +66,47 @@
 - **Given** tôi cập nhật thông tin trong `src/config/site.ts` hoặc thêm 1 entry mới vào `src/templates/registry.ts`,
 - **When** tôi chạy `npm run build`,
 - **Then** Header, Footer, SEO metadata, lưới Bento, bộ lọc và các route tĩnh `/templates/[slug]` + `/preview/[slug]` tự động cập nhật đồng bộ.
+
+---
+
+## `US-06`: Thử dáng móng & sắc sơn trực quan trước khi đặt lịch (`FR-08`)
+**Là một** khách hàng nữ đang tìm tiệm nail cao cấp,
+**Tôi muốn** bấm chọn dáng móng (Hạnh nhân, Vuông bo, Coffin...), màu sơn (Ngọc trai, Mắt mèo, Vàng kim), bật/tắt French Tip và đổi tông da tay để xem mô phỏng trực tiếp,
+**Để** chốt trước kiểu móng hợp tay rồi đính kèm thẳng vào lịch hẹn mà không phải giải thích dài dòng.
+
+### Acceptance Criteria
+- **Given** tôi đang ở mục Thử màu móng của mẫu `NHÃ — Tiệm Nail Nghệ Thuật`,
+- **When** tôi chọn dáng `Hạnh nhân`, màu `Mắt mèo Nâu Hổ Phách`, bật `French Tip Vàng Kim` và bấm `"Áp dụng mẫu này vào lịch hẹn"`,
+- **Then** bàn tay SVG cập nhật tức thì hiệu ứng ánh sáng/nhũ/viền tip và biểu mẫu Đặt lịch VIP tự động gắn nhãn cấu hình móng này.
+
+---
+
+## `US-07`: Phối nhiều dịch vụ & tự ước lượng thời gian lẫn chi phí (`FR-09`)
+**Là một** khách hàng chuẩn bị làm combo tay + chân + spa,
+**Tôi muốn** tích chọn nhiều dịch vụ cùng lúc trong thực đơn để thấy ngay tổng số phút làm và tổng tiền VND,
+**Để** chủ động sắp xếp quỹ thời gian trong ngày và biết trước chi phí minh bạch.
+
+### Acceptance Criteria
+- **Given** tôi đang xem Bảng dịch vụ của `Nhã`,
+- **When** tôi chọn thêm hoặc bỏ bớt 2–3 dịch vụ và mở Drawer tóm tắt gói,
+- **Then** tổng thời gian (phút/giờ) và tổng VND tính lại chính xác theo thời gian thực, đồng thời đồng bộ sang bước chọn giờ hẹn.
+
+---
+
+## `US-08`: Đặt lịch VIP chọn Chi nhánh, Master Artist & nhận Thẻ Hẹn (`FR-10`)
+**Là một** khách hàng bận rộn,
+**Tôi muốn** chọn đúng chi nhánh gần nhà, nghệ nhân nail sở trường, ngày và khung giờ còn trống phù hợp với tổng thời lượng gói dịch vụ,
+**Để** nhận ngay mã hẹn xác nhận rõ ràng mang tới tiệm.
+
+### Acceptance Criteria
+- **Given** tôi đã chọn gói dịch vụ (ví dụ 105 phút),
+- **When** tôi chọn Chi nhánh, Master Artist, Ngày và khung giờ hợp lệ (hệ thống tự khóa slot quá muộn sau `21:00`), nhập Họ tên + SĐT và bấm `"Xác nhận lịch hẹn VIP"`,
+- **Then** hệ thống hiển thị Thẻ Hẹn VIP chứa mã hẹn `NHA-XXXX`, giờ bắt đầu → kết thúc, danh sách dịch vụ, màu móng đã thử và nút sao chép mã.
+
+---
+
+## `US-09`: Khám phá đồng nhất qua Bento, Marquee & Trang danh mục Dịch vụ (`FR-11`)
+**Là một** chủ tiệm nail đang tham khảo mẫu tại `Xưởng Phần Mềm`,
+**Tôi muốn** thấy ngay mẫu `NHÃ — Tiệm Nail Nghệ Thuật` ở vị trí nổi bật đầu trang, trên dải Marquee và gọn gàng bên cạnh `Mộc Bistro` tại `/danh-muc/dich-vu/`,
+**Để** dễ dàng so sánh và bấm mở Live Preview đa thiết bị.
+

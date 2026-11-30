@@ -28,7 +28,7 @@ export const siteConfig: SiteConfig = {
   ).replace(/\/+$/, ""),
   tagline: "Tuyển tập mẫu website & phần mềm tương tác chuẩn SEO",
   description:
-    "Khám phá thư viện mẫu website và giao diện phần mềm được thiết kế chỉn chu theo từng ngành hàng: Bán lẻ E-commerce, Landing Page SaaS, Portfolio sáng tạo, Nhà hàng Bistro và Giáo dục STEM.",
+    "Khám phá thư viện mẫu website và giao diện phần mềm được thiết kế chỉn chu theo từng ngành hàng: Tiệm Nail Luxury, Bán lẻ E-commerce, Landing Page SaaS, Portfolio sáng tạo, Nhà hàng Bistro và Giáo dục STEM.",
   locale: "vi_VN",
   contact: {
     hotline: "0901 234 567",

@@ -3,20 +3,20 @@
 ## Project Metadata
 - **Project Name**: Xưởng Phần Mềm (`awesome-apps-UI` / `xuong-phan-mem.pages.dev`) — Thư viện trưng bày mẫu giao diện website & phần mềm tương tác chuẩn SEO
 - **Project Type**: Greenfield (`Next.js 16 App Router + TypeScript + Tailwind CSS v4 + Framer Motion + Lucide Icons · Static Export`)
-- **Active Phase**: `CONSTRUCTION` (Scoped Release + `UNIT-09` Complete)
-- **Active Stage**: `UNIT-09` Completed — Comprehensive SEO Upgrade & Brand Refresh (`Xưởng Phần Mềm`, `23/23` Static Pages)
-- **Last Updated**: `2026-11-30T02:57:00Z`
+- **Active Phase**: `CONSTRUCTION` (`UNIT-11` Complete — 6 Flagship Templates / `25/25` Static Pages)
+- **Active Stage**: `UNIT-11` Completed — `NHÃ — Tiệm Nail Nghệ Thuật` (`nha-nail-luxury`), Marquee & Category Grid QA (`25/25` Static Pages)
+- **Last Updated**: `2026-11-30T04:20:00Z`
 
 ---
 
 ## Phase 1: INCEPTION Progress
 - [x] **Stage 1.1: Workspace Detection & Baseline Scaffold** — Khởi tạo khung Next.js 16 Static Export (`package.json`, `next.config.ts`, `tsconfig.json`, `eslint.config.mjs`, `src/config/site.ts`, `src/templates/registry.ts`) và cài đặt dependencies sạch 0 lỗi.
-- [x] **Stage 1.2: Requirements Analysis** — Hoàn tất phân tích `FR-*`, `NFR-*`, `CON-*`, `PRE-*`, `EX-*`, `SC-*` từ 11 quyết định `/grill-me` trong [`requirements.md`](inception/requirements/requirements.md).
-- [x] **Stage 1.3: User Stories** — Định nghĩa `US-01` → `US-05` với tiêu chí chấp nhận Given/When/Then trong [`user-stories.md`](inception/user-stories/user-stories.md).
-- [x] **Stage 1.4: Application & UI Design** — Hoàn tất kiến trúc cô lập iframe + Static Export tại [`architecture.md`](inception/application-design/architecture.md) và thiết kế Creative Agency + 6 mẫu flagship tại [`ui-design.md`](inception/application-design/ui-design.md).
-- [x] **Stage 1.5: Units Generation** — Phân rã 6 Units độc lập (`UNIT-01` → `UNIT-06`) trong [`units.md`](inception/units/units.md).
+- [x] **Stage 1.2: Requirements Analysis** — Hoàn tất phân tích `FR-*`, `NFR-*`, `CON-*`, `PRE-*`, `EX-*`, `SC-*` từ 11 quyết định `/grill-me` và bổ sung `FR-08..11` cho mẫu Nail Luxury trong [`requirements.md`](inception/requirements/requirements.md).
+- [x] **Stage 1.3: User Stories** — Định nghĩa `US-01` → `US-09` với tiêu chí chấp nhận Given/When/Then trong [`user-stories.md`](inception/user-stories/user-stories.md).
+- [x] **Stage 1.4: Application & UI Design** — Hoàn tất kiến trúc cô lập iframe + Static Export tại [`architecture.md`](inception/application-design/architecture.md) và thiết kế Creative Agency + mẫu flagship Quiet Luxury Nail tại [`ui-design.md`](inception/application-design/ui-design.md).
+- [x] **Stage 1.5: Units Generation** — Phân rã Units độc lập (`UNIT-01` → `UNIT-11`) trong [`units.md`](inception/units/units.md).
 - [x] **Stage 1.6: Workflow Planning** — Hoàn tất [`execution-plan.md`](inception/plans/execution-plan.md) và [`construction-plan.md`](construction/plans/construction-plan.md).
-- [x] **Gate 1 Sign-Off**: Đã được người dùng phê duyệt (triển khai `UNIT-01`, `UNIT-02`, `UNIT-03`, `UNIT-06`; tạm bỏ qua `UNIT-04` và `UNIT-05`).
+- [x] **Gate 1 Sign-Off**: Đã được người dùng phê duyệt (`NHÃ — Tiệm Nail Nghệ Thuật` / `nha-nail-luxury`, vị trí `#1` đầu lưới Bento, `UNIT-10` → `UNIT-11`).
 
 ---
 
@@ -30,7 +30,9 @@
 - [x] **`UNIT-07`**: Brand Refresh & Shadcn-Studio-Inspired Showcase Upgrades (Light/Dark Mode Toggle, Dual-Row Showcase Marquee, Visual Bento Highlights, Vertical Wall of Love & Hero Animated Counters)
 - [x] **`UNIT-08`**: Technical SEO Foundation & Branded Error Pages (`sitemap.xml`, `robots.txt`, `manifest.webmanifest`, `icon.svg`, JSON-LD, canonical URLs, `not-found.tsx`, `error.tsx`, `global-error.tsx`, `/500/`)
 - [x] **`UNIT-09`**: Comprehensive SEO Upgrade & Brand Refresh to **Xưởng Phần Mềm** (`xuong-phan-mem.pages.dev`, 6 static OG images `1200×630`, `apple-touch-icon.png`, rich `/templates/[slug]/` SEO detail + Breadcrumb + `SoftwareApplication` JSON-LD, `/danh-muc/[category]/` landing pages, `FaqSection` + `FAQPage` Schema, local WebP avatars/showcase & Google Search Console env support)
-- [x] **Full Build & Verification**: `npm run typecheck && npm run lint && npm run build` (`23/23` Static Pages)
+- [x] **`UNIT-10`**: Quiet Luxury Nail Atelier (`nha-nail-luxury` — `NHÃ — Tiệm Nail Nghệ Thuật`): 8 WebP assets + static OG `1200×630`, Interactive Nail Try-On Studio SVG, Multi-select Service Menu & Drawer, VIP Booking + Appointment Pass, Registry #1 placement
+- [x] **`UNIT-11`**: `ShowcaseMarquee` 2-card Nail upgrade, `/danh-muc/[category]/` 12-col Grid Balancing (`7+5` for `dich-vu`), Dual-Mode Static Export QA (`25/25` pages) & AI-DLC Release Docs
+- [x] **Full Build & Verification**: `npm run typecheck && npm run lint && npm run build` (`25/25` Static Pages) + `NEXT_PUBLIC_BASE_PATH=/awesome-apps-UI npm run build`
 
 ---
 

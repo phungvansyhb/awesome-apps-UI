@@ -14,11 +14,13 @@ interface MarqueeBlock {
     | "portfolio-poster"
     | "bistro-plates"
     | "lumiere-hero"
+    | "nail-editorial"
     | "axiom-wave"
     | "bistro-booking"
     | "lumiere-swatches"
     | "kova-console"
-    | "lumiere-lookbook";
+    | "lumiere-lookbook"
+    | "nail-tryon";
 }
 
 const TOP_ROW_BLOCKS: MarqueeBlock[] = [
@@ -39,12 +41,12 @@ const TOP_ROW_BLOCKS: MarqueeBlock[] = [
     previewType: "bistro-plates",
   },
   {
-    id: "lumiere-hero",
-    label: "Hero Lookbook Nội Thất Bắc Âu",
-    category: "LUMIÈRE · Bán lẻ",
-    href: "/templates/lumiere-noi-that/",
-    accentLabel: "Giỏ hàng tính VND",
-    previewType: "lumiere-hero",
+    id: "nail-editorial",
+    label: "Hero Tạp Chí Quiet Luxury & Đặt Lịch",
+    category: "NHÃ · Nail Nghệ Thuật",
+    href: "/templates/nha-nail-luxury/",
+    accentLabel: "Kem ngà & Vàng kim",
+    previewType: "nail-editorial",
   },
   {
     id: "axiom-wave",
@@ -82,12 +84,12 @@ const BOTTOM_ROW_BLOCKS: MarqueeBlock[] = [
     previewType: "kova-console",
   },
   {
-    id: "lumiere-lookbook",
-    label: "Không Gian Trưng Bày Editorial",
-    category: "LUMIÈRE · Kiến trúc",
-    href: "/templates/lumiere-noi-that/",
-    accentLabel: "Trải nghiệm đa thiết bị",
-    previewType: "lumiere-lookbook",
+    id: "nail-tryon",
+    label: "Thử Dáng Móng, Mắt Mèo & Tính Giá VND",
+    category: "NHÃ · Tương tác thật",
+    href: "/templates/nha-nail-luxury/",
+    accentLabel: "5 dáng · 8 sắc sơn",
+    previewType: "nail-tryon",
   },
 ];
 
@@ -194,6 +196,53 @@ function ShowcaseCardVisual({ block }: { block: MarqueeBlock }) {
             loading="lazy"
             className="h-full w-full rounded-full object-contain drop-shadow-[0_14px_24px_rgba(24,24,24,0.16)]"
           />
+        </div>
+      </div>
+    );
+  }
+
+  if (block.previewType === "nail-editorial") {
+    return (
+      <div className="grid h-full w-full grid-cols-12 gap-2.5 overflow-hidden rounded-xl border border-[#E6DDD0] bg-[#FAF6F0] p-3 text-[#1D1714]">
+        <div className="col-span-7 flex flex-col justify-between py-0.5">
+          <div className="flex items-center justify-between gap-1.5">
+            <span className="rounded-full bg-[#B68D4C] px-2.5 py-0.5 text-[9px] font-semibold tracking-[0.08em] text-[#FAF6F0] uppercase">
+              BST Thu – Đông
+            </span>
+            <span className="font-serif text-[10px] font-semibold tracking-[0.12em] text-[#8C775E]">
+              NHÃ
+            </span>
+          </div>
+
+          <div>
+            <p className="font-serif text-[16px] leading-[1.15] font-semibold text-[#1D1714]">
+              Nghệ Thuật Đầu Ngón Tay
+            </p>
+            <p className="mt-1 text-[10px] leading-snug text-[#6E645B]">
+              Sơn gel Nhật Bản · Dưỡng tay thủ công
+            </p>
+          </div>
+
+          <div className="flex items-center justify-between gap-2 pt-1">
+            <span className="rounded-full bg-[#1D1714] px-2.5 py-1 text-[9px] font-semibold text-[#FAF6F0]">
+              Đặt lịch VIP →
+            </span>
+            <span className="font-mono text-[9.5px] font-semibold text-[#8C6833]">
+              Từ 450.000 ₫
+            </span>
+          </div>
+        </div>
+
+        <div className="relative col-span-5 overflow-hidden rounded-2xl border border-[#E6DDD0]">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={withBasePath("/images/nha-nail-luxury/hero-manicure.webp")}
+            alt="Nghệ thuật làm móng Quiet Luxury tại NHÃ"
+            loading="lazy"
+            decoding="async"
+            className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+          />
+          <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#1D1714]/25 via-transparent to-transparent" />
         </div>
       </div>
     );
@@ -470,6 +519,137 @@ function ShowcaseCardVisual({ block }: { block: MarqueeBlock }) {
               />
             ))}
           </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (block.previewType === "nail-tryon") {
+    return (
+      <div className="grid h-full w-full grid-cols-12 gap-2.5 overflow-hidden rounded-xl border border-[#E6DDD0] bg-[#FAF6F0] p-3 text-[#1D1714]">
+        <div className="col-span-7 flex flex-col justify-between py-0.5">
+          <div className="flex items-center justify-between gap-1">
+            <span className="text-[8.5px] font-semibold tracking-[0.12em] text-[#8C6833] uppercase">
+              Thử dáng Hạnh nhân
+            </span>
+            <span className="rounded-full bg-[#EFE7DA] px-2 py-0.5 text-[8.5px] font-semibold text-[#5E5246]">
+              3 hiệu ứng
+            </span>
+          </div>
+
+          {/* 3 Almond-shaped SVG nails: Pearl, Amber Cat-Eye, Gold French Tip */}
+          <div className="flex items-center justify-between gap-2 px-1 py-1">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 162 66"
+              fill="none"
+              className="h-[62px] w-full"
+            >
+              <defs>
+                <linearGradient id="nha-marquee-pearl" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stopColor="#FFFDF9" />
+                  <stop offset="55%" stopColor="#F3E9DC" />
+                  <stop offset="100%" stopColor="#DFCFBC" />
+                </linearGradient>
+                <linearGradient id="nha-marquee-cateye" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stopColor="#9C602A" />
+                  <stop offset="50%" stopColor="#6D3D17" />
+                  <stop offset="100%" stopColor="#3B1F0A" />
+                </linearGradient>
+                <linearGradient id="nha-marquee-cateye-beam" x1="0" y1="1" x2="1" y2="0">
+                  <stop offset="0%" stopColor="#F6D89C" stopOpacity="0" />
+                  <stop offset="50%" stopColor="#FCE7B8" stopOpacity="0.95" />
+                  <stop offset="100%" stopColor="#F6D89C" stopOpacity="0" />
+                </linearGradient>
+                <linearGradient id="nha-marquee-french" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stopColor="#F8EFE7" />
+                  <stop offset="100%" stopColor="#EADBD0" />
+                </linearGradient>
+              </defs>
+
+              {/* 1. Ngọc Trai */}
+              <g transform="translate(8, 4)">
+                <path
+                  d="M20 2 C28 10, 34 26, 33 44 C32 53, 27 58, 20 58 C13 58, 8 53, 7 44 C6 26, 12 10, 20 2 Z"
+                  fill="url(#nha-marquee-pearl)"
+                  stroke="#D8C9B6"
+                  strokeWidth="1"
+                />
+                <ellipse
+                  cx="16"
+                  cy="24"
+                  rx="2.6"
+                  ry="10"
+                  transform="rotate(-10 16 24)"
+                  fill="#FFFFFF"
+                  fillOpacity="0.72"
+                />
+              </g>
+
+              {/* 2. Mắt Mèo Hổ Phách */}
+              <g transform="translate(61, 4)">
+                <path
+                  d="M20 2 C28 10, 34 26, 33 44 C32 53, 27 58, 20 58 C13 58, 8 53, 7 44 C6 26, 12 10, 20 2 Z"
+                  fill="url(#nha-marquee-cateye)"
+                  stroke="#B68D4C"
+                  strokeWidth="1"
+                />
+                <path
+                  d="M11 38 L29 14"
+                  stroke="url(#nha-marquee-cateye-beam)"
+                  strokeWidth="5.5"
+                  strokeLinecap="round"
+                />
+                <circle cx="24" cy="20" r="1.4" fill="#FFF7E2" />
+              </g>
+
+              {/* 3. French Tip Vàng Kim */}
+              <g transform="translate(114, 4)">
+                <path
+                  d="M20 2 C28 10, 34 26, 33 44 C32 53, 27 58, 20 58 C13 58, 8 53, 7 44 C6 26, 12 10, 20 2 Z"
+                  fill="url(#nha-marquee-french)"
+                  stroke="#D8C9B6"
+                  strokeWidth="1"
+                />
+                <path
+                  d="M20 2 C26 8, 30 16, 31 24 C25 18, 15 18, 9 24 C10 16, 14 8, 20 2 Z"
+                  fill="#B68D4C"
+                />
+                <path
+                  d="M14 14 C17 11, 22 10, 25 12"
+                  stroke="#F7E2B4"
+                  strokeWidth="1.2"
+                  strokeLinecap="round"
+                />
+              </g>
+            </svg>
+          </div>
+
+          <div className="flex items-center justify-between gap-2">
+            <div className="flex items-center gap-1.5">
+              <span className="h-3.5 w-3.5 rounded-full border border-[#D4C5B3] bg-[#F5EDE2]" />
+              <span className="h-3.5 w-3.5 rounded-full border-2 border-[#1D1714] bg-[#8E5322]" />
+              <span className="h-3.5 w-3.5 rounded-full bg-[#B68D4C]" />
+              <span className="h-3.5 w-3.5 rounded-full bg-[#7A2C34]" />
+            </div>
+            <span className="shrink-0 rounded-full border border-[#E6DDD0] bg-white px-2 py-0.5 font-mono text-[8.5px] font-bold text-[#1D1714]">
+              105 phút · 890.000 ₫
+            </span>
+          </div>
+        </div>
+
+        <div className="relative col-span-5 overflow-hidden rounded-xl border border-[#E6DDD0]">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={withBasePath("/images/nha-nail-luxury/lookbook-cateye.webp")}
+            alt="Bộ móng Mắt Mèo Hổ Phách tại NHÃ"
+            loading="lazy"
+            decoding="async"
+            className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+          />
+          <span className="absolute bottom-2 left-2 rounded-full bg-[#1D1714]/80 px-2 py-0.5 text-[8.5px] font-semibold text-[#FAF6F0] backdrop-blur-sm">
+            Mắt Mèo
+          </span>
         </div>
       </div>
     );

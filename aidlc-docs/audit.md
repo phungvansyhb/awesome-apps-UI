@@ -608,3 +608,25 @@
 - **Artifacts & Files Updated**:
   - [`aidlc-docs/audit.md`](audit.md) — Ghi nhận lịch sử commit & push `UNIT-09`.
 - **Verification & Gate Status**: Đã qua `npm run typecheck && npm run lint && npm run build` (0 lỗi, 23/23 trang tĩnh); tiến hành `git add`, `git commit`, `git push`.
+
+---
+
+## [2026-11-30T04:21:00Z] — Prompt 47: Design & Build Quiet Luxury Nail Atelier Template (`nha-nail-luxury` / `NHÃ — Tiệm Nail Nghệ Thuật`) via AI-DLC (`UNIT-10` & `UNIT-11`)
+- **Phase / Stage**: `INCEPTION (Grill-Me & Gate 1) → CONSTRUCTION (UNIT-10 & UNIT-11)`
+- **User Input**: `"thiết kế template cho các tiệm nail theo phong cách luxury"`
+- **Clarifications / Decisions**:
+  - **Danh mục (`A1`)**: Gộp vào `dich-vu` ("Dịch vụ / Hospitality") cùng `Mộc Bistro`.
+  - **Thương hiệu (`A2`)**: **`NHÃ — Tiệm Nail Nghệ Thuật`** (`slug: "nha-nail-luxury"`, `brandTitle: "Nhã — Tiệm Nail Nghệ Thuật & Dưỡng Tay Cao Cấp"`).
+  - **Bảng màu & Thẩm mỹ (`A3`)**: **Quiet Luxury (Nền sáng)** — Kem ngà Champagne `#FAF6F0`, lụa ấm `#F3ECE1`, nâu Espresso `#1D1714`, vàng kim `#B68D4C`.
+  - **Tính năng tương tác flagship (`A4`)**: (1) Studio thử dáng móng SVG (5 dáng, 8 sắc sơn + hiệu ứng ngọc trai/mắt mèo/nhũ/lì, French Tip, 3 tông da), (2) Thực đơn đa dịch vụ tự tính phút & VND + Drawer Add-on, (3) Đặt lịch VIP chọn 3 chi nhánh, 3 Master Artist, khung giờ khóa slot quá `21:00` và xuất Thẻ Hẹn `NHA-XXXX`.
+  - **Hiển thị Trang chủ & Danh mục (`A5`)**: Đặt `nha-nail-luxury` ở vị trí `#1` đầu lưới True Bento (`index 0`, `lg:col-span-7`) giữ tương phản Dark/Light với `KOVA AI`; thay 2 thẻ `LUMIÈRE` trùng lặp trong `ShowcaseMarquee.tsx` bằng 2 thẻ `NHÃ`; sửa lưới `/danh-muc/[category]/` thành `7 + 5` cho 2 mẫu và bổ sung thẻ CTA cho danh mục lẻ.
+- **Artifacts & Files Updated**:
+  - **Tài nguyên ảnh tĩnh (`UNIT-10`)**: `public/images/nha-nail-luxury/{hero-manicure,lookbook-cateye,lookbook-pearl,spa-ritual,atelier-interior,artist-1,artist-2,artist-3}.webp`, `public/og/nha-nail-luxury.png` (`1200×630`).
+  - **Mã nguồn mẫu & Registry (`UNIT-10`)**: `src/templates/nha-nail-luxury/data.ts`, `src/templates/nha-nail-luxury/index.tsx`, `src/templates/registry.ts`, `src/config/site.ts`, `src/app/layout.tsx`, `src/app/sitemap.ts`.
+  - **Gallery Marquee & Danh mục (`UNIT-11`)**: `src/components/gallery/ShowcaseMarquee.tsx`, `src/app/danh-muc/[category]/page.tsx`.
+  - **AI-DLC Docs**: [`aidlc-docs/inception/requirements/requirements.md`](inception/requirements/requirements.md), [`aidlc-docs/inception/user-stories/user-stories.md`](inception/user-stories/user-stories.md), [`aidlc-docs/inception/application-design/architecture.md`](inception/application-design/architecture.md), [`aidlc-docs/inception/application-design/ui-design.md`](inception/application-design/ui-design.md), [`aidlc-docs/inception/units/units.md`](inception/units/units.md), [`aidlc-docs/inception/plans/execution-plan.md`](inception/plans/execution-plan.md), [`aidlc-docs/construction/plans/construction-plan.md`](construction/plans/construction-plan.md), [`aidlc-docs/operations/release-and-packaging.md`](operations/release-and-packaging.md), [`aidlc-docs/aidlc-state.md`](aidlc-state.md), [`aidlc-docs/audit.md`](audit.md).
+- **Verification & Gate Status**:
+  - **Gate 1 Sign-Off**: Được người dùng phê duyệt trước khi triển khai `UNIT-10` → `UNIT-11`.
+  - `npm run typecheck && npm run lint && npm run build`: **PASS** (0 lỗi TypeScript, 0 lỗi ESLint, xuất tĩnh **25/25 trang** gồm `/templates/nha-nail-luxury/`, `/preview/nha-nail-luxury/`, `/danh-muc/dich-vu/`).
+  - `NEXT_PUBLIC_BASE_PATH=/awesome-apps-UI npm run build`: **PASS** (0 lỗi, xác nhận prefix `/awesome-apps-UI/`), sau đó đã chạy lại `npm run build` sạch cho root domain.
+

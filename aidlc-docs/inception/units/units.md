@@ -104,3 +104,34 @@ Các hạng mục xây dựng được chia thành **6 Units (Bolts)** độc l�
   - `aidlc-docs/operations/release-and-packaging.md`
 - **Dependencies**: `UNIT-01` through `UNIT-05`.
 - **Verification Criteria**: `npm run typecheck && npm run lint && npm run build` pass 100%, thư mục `out/` chứa đầy đủ HTML cho trang chủ + 6 `/templates/*` + 6 `/preview/*`.
+
+---
+
+## `UNIT-10`: Brand Assets, Quiet Luxury Nail Template (`nha-nail-luxury`) & Registry Registration
+- **Scope**:
+  - Sinh và tối ưu hóa bộ 8 ảnh WebP cục bộ (`public/images/nha-nail-luxury/*.webp`) + 1 ảnh Open Graph tĩnh `1200×630` (`public/og/nha-nail-luxury.png`).
+  - Xây dựng dữ liệu tiếng Việt thuần túy (`src/templates/nha-nail-luxury/data.ts`) và giao diện tương tác Quiet Luxury (`src/templates/nha-nail-luxury/index.tsx`) gồm Studio thử dáng & màu sơn SVG, Menu đa dịch vụ cộng dồn phút/VND + Drawer, và Đặt lịch VIP xuất Thẻ Hẹn.
+  - Đăng ký `nha-nail-luxury` ở vị trí đầu tiên (`index 0`, `lg:col-span-7`) trong `src/templates/registry.ts` (nhóm `dich-vu`), cập nhật `src/config/site.ts`, `src/app/layout.tsx` và `src/app/sitemap.ts`.
+- **Target Files**:
+  - `public/images/nha-nail-luxury/{hero-manicure,lookbook-cateye,lookbook-pearl,spa-ritual,atelier-interior,artist-1,artist-2,artist-3}.webp`
+  - `public/og/nha-nail-luxury.png`
+  - `src/templates/nha-nail-luxury/data.ts`
+  - `src/templates/nha-nail-luxury/index.tsx`
+  - `src/templates/registry.ts`, `src/config/site.ts`, `src/app/layout.tsx`, `src/app/sitemap.ts`
+- **Dependencies**: Gate 1 Sign-Off.
+- **Verification Criteria**: `npm run typecheck && npm run lint && npm run build` pass 0 lỗi, xuất đầy đủ `/templates/nha-nail-luxury/` và `/preview/nha-nail-luxury/`.
+
+---
+
+## `UNIT-11`: Gallery Marquee, Category 2-Column Grid Fix & Dual-Mode Static Export QA
+- **Scope**:
+  - Cập nhật `src/components/gallery/ShowcaseMarquee.tsx` thay 2 thẻ `LUMIÈRE` trùng lặp bằng 2 thẻ Quiet Luxury Nail (`nail-editorial` ở hàng trên và `nail-tryon` ở hàng dưới).
+  - Sửa `src/app/danh-muc/[category]/page.tsx` áp dụng `getCategoryGridSlot` (`7 + 5` cho 2 mẫu tại `/danh-muc/dich-vu/`, kèm thẻ CTA `5 cột` khi danh mục có số mẫu lẻ).
+  - Kiểm tra responsive Mobile `390px`, build root & build subpath (`NEXT_PUBLIC_BASE_PATH=/awesome-apps-UI npm run build`), cập nhật `aidlc-docs/aidlc-state.md`, `aidlc-docs/audit.md`, `aidlc-docs/construction/plans/construction-plan.md`, `aidlc-docs/operations/release-and-packaging.md`.
+- **Target Files**:
+  - `src/components/gallery/ShowcaseMarquee.tsx`
+  - `src/app/danh-muc/[category]/page.tsx`
+  - `aidlc-docs/aidlc-state.md`, `aidlc-docs/audit.md`, `aidlc-docs/construction/plans/construction-plan.md`, `aidlc-docs/operations/release-and-packaging.md`
+- **Dependencies**: `UNIT-10`.
+- **Verification Criteria**: `npm run typecheck && npm run lint && npm run build` pass (25/25 trang tĩnh), subpath build pass, ảnh & OG hợp lệ.
+

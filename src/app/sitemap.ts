@@ -4,7 +4,7 @@ import { getActiveCategories, TEMPLATE_REGISTRY } from "@/templates/registry";
 
 export const dynamic = "force-static";
 
-const SITE_LAST_MODIFIED = new Date("2026-11-30T00:00:00Z");
+const SITE_LAST_MODIFIED = new Date("2026-11-30T04:00:00Z");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.siteUrl;

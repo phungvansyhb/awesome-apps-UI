@@ -61,3 +61,8 @@ Mỗi mẫu mang một bản sắc thẩm mỹ hoàn toàn riêng biệt để k
 6. **Dịch vụ / Hospitality — `AN NHIÊN RESORT & SPA`** (`an-nhien-resort`):
    - **Tông màu**: Trắng cát (`#FBF9F5`), xanh rừng trầm (`#1B3B2B`), nhấn vàng cát (`#C59D5F`).
    - **Điểm nhấn**: Trải nghiệm nghỉ dưỡng tĩnh tại, chuyển đổi hạng phòng/biệt thự, bộ chọn số đêm & số khách tự tính báo giá dự kiến theo VND, thư viện ẩm thực & spa.
+7. **Dịch vụ / Hospitality — `NHÃ — Tiệm Nail Nghệ Thuật`** (`nha-nail-luxury`):
+   - **Tông màu (Quiet Luxury)**: Kem ngà Champagne (`#FAF6F0`), lụa ấm (`#F3ECE1`), nâu Espresso (`#1D1714`), nhấn vàng kim chải mờ (`#B68D4C` / `#8F6A2E`).
+   - **Typography**: `Playfair Display` cho tiêu đề tạp chí & chữ ký `Nhã.`, `Be Vietnam Pro` cho dịch vụ/đặt lịch, `JetBrains Mono` cho thời lượng, giá VND & mã hẹn `NHA-XXXX`.
+   - **Điểm nhấn**: Studio thử dáng móng SVG (5 dáng, 8 sắc sơn, French tip, 3 tông da), Thực đơn đa dịch vụ tự tính phút & VND + Drawer, Đặt lịch chọn Chi nhánh / Master Artist / Giờ trống & xuất Thẻ Hẹn VIP.
+

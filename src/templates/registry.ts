@@ -3,6 +3,7 @@ import { KhoiNguyenPortfolioTemplate } from "./khoi-nguyen-portfolio";
 import { KovaAiSaasTemplate } from "./kova-ai-saas";
 import { LumiereNoiThatTemplate } from "./lumiere-noi-that";
 import { MocBistroTemplate } from "./moc-bistro-nha-hang";
+import { NhaNailLuxuryTemplate } from "./nha-nail-luxury";
 import type {
   TemplateCategory,
   TemplateCategoryId,
@@ -48,7 +49,7 @@ export const TEMPLATE_CATEGORIES: TemplateCategory[] = [
     label: "Dịch vụ / Hospitality",
     shortLabel: "Dịch vụ",
     description:
-      "Trải nghiệm thương hiệu nghỉ dưỡng, nhà hàng và đặt lịch cao cấp.",
+      "Trải nghiệm thương hiệu tiệm nail nghệ thuật, spa dưỡng da, nhà hàng và đặt lịch cao cấp.",
   },
   {
     id: "giao-duc",
@@ -63,6 +64,38 @@ export const TEMPLATE_CATEGORIES: TemplateCategory[] = [
  * Single source of truth for all templates rendered in the Gallery and Preview routes.
  */
 export const TEMPLATE_REGISTRY: TemplateRegistryEntry[] = [
+  {
+    slug: "nha-nail-luxury",
+    name: "NHÃ — Tiệm Nail Nghệ Thuật",
+    brandTitle: "Nhã — Tiệm Nail Nghệ Thuật & Dưỡng Tay Cao Cấp",
+    category: "dich-vu",
+    tagline:
+      "Tiệm nail Quiet Luxury sắc kem champagne — thử dáng & màu sơn trên bàn tay SVG, chọn nhiều dịch vụ tính phút & đặt lịch VIP theo thợ.",
+    description:
+      "Mẫu website tiệm nail & spa cao cấp phong cách Quiet Luxury 100% tiếng Việt dành cho salon làm móng nghệ thuật, spa dưỡng tay chân và beauty studio — tích hợp Studio thử 5 dáng móng & 8 sắc sơn trực tiếp, bảng dịch vụ tự cộng thời gian & chi phí VND, cùng hệ thống đặt lịch VIP theo chi nhánh và Master Artist.",
+    tags: ["Quiet Luxury", "Thử màu móng", "Đặt lịch VIP"],
+    accentColor: "#B68D4C",
+    surfaceTone: "light",
+    bentoSpan: "wide",
+    featured: true,
+    highlights: [
+      "Studio thử 5 dáng móng, 8 sắc sơn (Ngọc trai, Mắt mèo, Kim sa, Lì), French Tip & 3 tông da trên bàn tay SVG",
+      "Bảng dịch vụ đa lựa chọn tự cộng dồn thời lượng phút/giờ & tổng chi phí VND kèm Drawer Add-on",
+      "Đặt lịch VIP chọn 3 chi nhánh, Master Artist, khung giờ tự khóa quá 21:00 & xuất Thẻ Hẹn NHA-XXXX",
+    ],
+    ogImage: "/og/nha-nail-luxury.png",
+    seoKeywords: [
+      "mẫu website tiệm nail",
+      "thiết kế website nail salon luxury",
+      "website đặt lịch làm móng spa cao cấp",
+    ],
+    idealFor: [
+      "Tiệm nail nghệ thuật & studio làm móng cao cấp",
+      "Beauty spa, chăm sóc tay chân & thẩm mỹ viện boutique",
+      "Chuỗi salon cần hệ thống đặt lịch theo thợ & thử màu trực tuyến",
+    ],
+    Component: NhaNailLuxuryTemplate,
+  },
   {
     slug: "lumiere-noi-that",
     name: "LUMIÈRE Nội Thất",

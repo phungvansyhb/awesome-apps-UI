@@ -3,9 +3,9 @@
 ## Project Metadata
 - **Project Name**: Xưởng Phần Mềm (`awesome-apps-UI` / `xuong-phan-mem.pages.dev`) — Thư viện trưng bày mẫu giao diện website & phần mềm tương tác chuẩn SEO
 - **Project Type**: Greenfield (`Next.js 16 App Router + TypeScript + Tailwind CSS v4 + Framer Motion + Lucide Icons · Static Export`)
-- **Active Phase**: `CONSTRUCTION` (`UNIT-11` Complete — 6 Flagship Templates / `25/25` Static Pages)
-- **Active Stage**: `UNIT-11` Completed — `NHÃ — Tiệm Nail Nghệ Thuật` (`nha-nail-luxury`), Marquee & Category Grid QA (`25/25` Static Pages)
-- **Last Updated**: `2026-11-30T04:20:00Z`
+- **Active Phase**: `CONSTRUCTION` (`UNIT-11` Complete + `NHÃ` v2 Pure White Dashed-Bento Redesign)
+- **Active Stage**: `NHÃ v2 Completed` — Pure White `#FFFFFF` + Black `#0D0D0D`, Dashed Bento Grid, Mobile `390px` Fix & Zero `Sparkles` (`25/25` Static Pages)
+- **Last Updated**: `2026-11-30T04:55:00Z`
 
 ---
 

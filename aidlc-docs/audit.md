@@ -630,3 +630,23 @@
   - `npm run typecheck && npm run lint && npm run build`: **PASS** (0 lỗi TypeScript, 0 lỗi ESLint, xuất tĩnh **25/25 trang** gồm `/templates/nha-nail-luxury/`, `/preview/nha-nail-luxury/`, `/danh-muc/dich-vu/`).
   - `NEXT_PUBLIC_BASE_PATH=/awesome-apps-UI npm run build`: **PASS** (0 lỗi, xác nhận prefix `/awesome-apps-UI/`), sau đó đã chạy lại `npm run build` sạch cho root domain.
 
+---
+
+## [2026-11-30T04:55:00Z] — Prompt 48: Redesign `NHÃ` (`nha-nail-luxury`) to Pure White `#FFFFFF` + Black `#0D0D0D` Dashed Bento Grid, Mobile `390px` Fix & Zero `Sparkles`
+- **Phase / Stage**: `CONSTRUCTION / UX & Visual Redesign (nha-nail-luxury v2)`
+- **User Input**: `"1, Theo quan điểm cá nhân của tôi trang web cần nhấn mạnh được: các dịch vụ và giá cả của quán , các sản phẩm mẫu nail shop đã làm + feedback khách hàng, địa chỉ + thời gian làm việc  2, trang Nhã đang gặp khá nhiều lỗi trên màn hình mobile  3, tôi rất không thích icon sparkles này trông rất giống AI 4, layout đang khá nhàm chán, hãy áp dụng bento grid , column layout, dashborder thay vì grid thông thường 5, tôi nghĩ nền màu trắng tinh khiết + chữ đen sẽ làm nổi bật các bộ nail hơn"`
+- **Clarifications / Decisions**:
+  - **Bảng màu (Điểm 5)**: Chuyển toàn bộ `nha-nail-luxury` sang **nền trắng tinh khiết (`#FFFFFF`)**, khối phụ (`#FAFAFA`), chữ đen (`#0D0D0D`), chữ phụ (`#525252`) để tôn bật sắc sơn và ảnh các bộ nail thật.
+  - **Layout (Điểm 4)**: Áp dụng **Bento Grid + Column Layout + Đường viền nét đứt kiến trúc (`border-dashed border-[#D4D4D4]`)** xuyên suốt Hero Bento 12 cột, Lưới Bento Mẫu Nail Đã Làm (tự thích ứng 1/2/4/5 mẫu kín 12 cột), Dải 3 cột Feedback khách hàng, Ma trận Bảng giá 2 cột + Cột tạm tính Add-on bên phải, và Cột Địa chỉ + Đặt lịch VIP.
+  - **Trọng tâm nội dung (Điểm 1)**: Thanh thông tin đầu trang + Hero + Cột Đặt lịch hiển thị rõ **Địa chỉ 3 chi nhánh & giờ làm việc (`09:30 – 21:00`)**; chuyên mục **`#san-pham-mau`** trình bày 5 bộ nail thực tế shop đã làm (`#NHA-01` → `#NHA-05`) kèm giá & feedback thật; chuyên mục **`#bang-dich-vu`** làm nổi bật bảng giá VND minh bạch.
+  - **Sửa lỗi Mobile `390px` & Xóa `Sparkles` (Điểm 2 & 3)**: Đưa thanh trạng thái màu/dáng móng xuống dưới SVG tay trong `HandTryOnStage` (không còn đè cổ tay), bổ sung `min-w-0` / `box-border appearance-none` cho input date, gọn Header mobile (`Gói (N)`), Toast giới hạn `max-w-[calc(100vw-2rem)]`, và xóa 100% icon `Sparkles` khỏi `src/templates/nha-nail-luxury/` cùng 2 thẻ Nail trên `ShowcaseMarquee.tsx`.
+- **Artifacts & Files Updated**:
+  - [`src/templates/nha-nail-luxury/data.ts`](../src/templates/nha-nail-luxury/data.ts) — Bổ sung `COMPLETED_NAIL_WORKS`, `WORK_CATEGORIES`, `SALON_TESTIMONIALS`.
+  - [`src/templates/nha-nail-luxury/index.tsx`](../src/templates/nha-nail-luxury/index.tsx) — Thiết kế lại hoàn toàn theo Pure White + Black + Dashed Bento Grid, sửa triệt để responsive `390px` và bỏ `Sparkles`.
+  - [`src/components/gallery/ShowcaseMarquee.tsx`](../src/components/gallery/ShowcaseMarquee.tsx), [`src/templates/registry.ts`](../src/templates/registry.ts), `public/og/nha-nail-luxury.png`.
+  - [`aidlc-docs/inception/application-design/ui-design.md`](inception/application-design/ui-design.md), [`aidlc-docs/aidlc-state.md`](aidlc-state.md), [`aidlc-docs/audit.md`](audit.md).
+- **Verification & Gate Status**:
+  - `rg "Sparkles" src/templates/nha-nail-luxury/`: **0 kết quả (`NO_SPARKLES`)**.
+  - `npm run typecheck && npm run lint && npm run build`: **PASS** (0 lỗi, **25/25 trang tĩnh**).
+
+

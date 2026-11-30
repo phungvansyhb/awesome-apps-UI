@@ -42,10 +42,10 @@ const TOP_ROW_BLOCKS: MarqueeBlock[] = [
   },
   {
     id: "nail-editorial",
-    label: "Hero Tạp Chí Quiet Luxury & Đặt Lịch",
+    label: "Bảng Giá Minh Bạch & Mẫu Đã Làm",
     category: "NHÃ · Nail Nghệ Thuật",
     href: "/templates/nha-nail-luxury/",
-    accentLabel: "Kem ngà & Vàng kim",
+    accentLabel: "Trắng tinh & Bento",
     previewType: "nail-editorial",
   },
   {
@@ -203,46 +203,48 @@ function ShowcaseCardVisual({ block }: { block: MarqueeBlock }) {
 
   if (block.previewType === "nail-editorial") {
     return (
-      <div className="grid h-full w-full grid-cols-12 gap-2.5 overflow-hidden rounded-xl border border-[#E6DDD0] bg-[#FAF6F0] p-3 text-[#1D1714]">
+      <div className="grid h-full w-full grid-cols-12 gap-2.5 overflow-hidden rounded-xl border border-dashed border-[#D4D4D4] bg-[#FFFFFF] p-3 text-[#0D0D0D]">
         <div className="col-span-7 flex flex-col justify-between py-0.5">
           <div className="flex items-center justify-between gap-1.5">
-            <span className="rounded-full bg-[#B68D4C] px-2.5 py-0.5 text-[9px] font-semibold tracking-[0.08em] text-[#FAF6F0] uppercase">
-              BST Thu – Đông
+            <span className="border border-dashed border-[#0D0D0D] bg-[#FAFAFA] px-2 py-0.5 font-mono text-[8.5px] font-semibold tracking-[0.06em] text-[#0D0D0D] uppercase">
+              09:30 – 21:00
             </span>
-            <span className="font-serif text-[10px] font-semibold tracking-[0.12em] text-[#8C775E]">
-              NHÃ
+            <span className="font-serif text-[10.5px] font-semibold italic text-[#0D0D0D]">
+              Nhã.
             </span>
           </div>
 
           <div>
-            <p className="font-serif text-[16px] leading-[1.15] font-semibold text-[#1D1714]">
-              Nghệ Thuật Đầu Ngón Tay
+            <p className="font-serif text-[15.5px] leading-[1.15] font-medium text-[#0D0D0D]">
+              Bảng Giá & Mẫu Đã Làm
             </p>
-            <p className="mt-1 text-[10px] leading-snug text-[#6E645B]">
-              Sơn gel Nhật Bản · Dưỡng tay thủ công
+            <p className="mt-1 text-[10px] leading-snug text-[#525252]">
+              3 chi nhánh · Feedback 4.98★
             </p>
           </div>
 
-          <div className="flex items-center justify-between gap-2 pt-1">
-            <span className="rounded-full bg-[#1D1714] px-2.5 py-1 text-[9px] font-semibold text-[#FAF6F0]">
+          <div className="flex items-center justify-between gap-2 border-t border-dashed border-[#D4D4D4] pt-1.5">
+            <span className="bg-[#0D0D0D] px-2.5 py-1 text-[9px] font-semibold text-white">
               Đặt lịch VIP →
             </span>
-            <span className="font-mono text-[9.5px] font-semibold text-[#8C6833]">
-              Từ 450.000 ₫
+            <span className="font-mono text-[9.5px] font-bold text-[#0D0D0D]">
+              Từ 250.000 ₫
             </span>
           </div>
         </div>
 
-        <div className="relative col-span-5 overflow-hidden rounded-2xl border border-[#E6DDD0]">
+        <div className="relative col-span-5 overflow-hidden border border-dashed border-[#D4D4D4] bg-[#FAFAFA]">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={withBasePath("/images/nha-nail-luxury/hero-manicure.webp")}
-            alt="Nghệ thuật làm móng Quiet Luxury tại NHÃ"
+            alt="Mẫu móng hoàn thiện tại Nhã Nail Atelier"
             loading="lazy"
             decoding="async"
             className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
           />
-          <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#1D1714]/25 via-transparent to-transparent" />
+          <span className="absolute bottom-1.5 left-1.5 border border-dashed border-[#0D0D0D]/20 bg-white/95 px-1.5 py-0.5 font-mono text-[8px] font-bold text-[#0D0D0D]">
+            #NHA-03
+          </span>
         </div>
       </div>
     );
@@ -526,24 +528,24 @@ function ShowcaseCardVisual({ block }: { block: MarqueeBlock }) {
 
   if (block.previewType === "nail-tryon") {
     return (
-      <div className="grid h-full w-full grid-cols-12 gap-2.5 overflow-hidden rounded-xl border border-[#E6DDD0] bg-[#FAF6F0] p-3 text-[#1D1714]">
+      <div className="grid h-full w-full grid-cols-12 gap-2.5 overflow-hidden rounded-xl border border-dashed border-[#D4D4D4] bg-[#FFFFFF] p-3 text-[#0D0D0D]">
         <div className="col-span-7 flex flex-col justify-between py-0.5">
           <div className="flex items-center justify-between gap-1">
-            <span className="text-[8.5px] font-semibold tracking-[0.12em] text-[#8C6833] uppercase">
+            <span className="font-mono text-[8.5px] font-semibold tracking-[0.1em] text-[#0D0D0D] uppercase">
               Thử dáng Hạnh nhân
             </span>
-            <span className="rounded-full bg-[#EFE7DA] px-2 py-0.5 text-[8.5px] font-semibold text-[#5E5246]">
+            <span className="border border-dashed border-[#D4D4D4] bg-[#FAFAFA] px-1.5 py-0.5 font-mono text-[8.5px] font-semibold text-[#525252]">
               3 hiệu ứng
             </span>
           </div>
 
           {/* 3 Almond-shaped SVG nails: Pearl, Amber Cat-Eye, Gold French Tip */}
-          <div className="flex items-center justify-between gap-2 px-1 py-1">
+          <div className="flex items-center justify-between gap-2 border border-dashed border-[#D4D4D4] bg-[#FAFAFA] px-1 py-1">
             <svg
               aria-hidden="true"
               viewBox="0 0 162 66"
               fill="none"
-              className="h-[62px] w-full"
+              className="h-[58px] w-full"
             >
               <defs>
                 <linearGradient id="nha-marquee-pearl" x1="0" y1="0" x2="1" y2="1">
@@ -572,7 +574,7 @@ function ShowcaseCardVisual({ block }: { block: MarqueeBlock }) {
                 <path
                   d="M20 2 C28 10, 34 26, 33 44 C32 53, 27 58, 20 58 C13 58, 8 53, 7 44 C6 26, 12 10, 20 2 Z"
                   fill="url(#nha-marquee-pearl)"
-                  stroke="#D8C9B6"
+                  stroke="#D4D4D4"
                   strokeWidth="1"
                 />
                 <ellipse
@@ -591,7 +593,7 @@ function ShowcaseCardVisual({ block }: { block: MarqueeBlock }) {
                 <path
                   d="M20 2 C28 10, 34 26, 33 44 C32 53, 27 58, 20 58 C13 58, 8 53, 7 44 C6 26, 12 10, 20 2 Z"
                   fill="url(#nha-marquee-cateye)"
-                  stroke="#B68D4C"
+                  stroke="#0D0D0D"
                   strokeWidth="1"
                 />
                 <path
@@ -608,7 +610,7 @@ function ShowcaseCardVisual({ block }: { block: MarqueeBlock }) {
                 <path
                   d="M20 2 C28 10, 34 26, 33 44 C32 53, 27 58, 20 58 C13 58, 8 53, 7 44 C6 26, 12 10, 20 2 Z"
                   fill="url(#nha-marquee-french)"
-                  stroke="#D8C9B6"
+                  stroke="#D4D4D4"
                   strokeWidth="1"
                 />
                 <path
@@ -627,18 +629,18 @@ function ShowcaseCardVisual({ block }: { block: MarqueeBlock }) {
 
           <div className="flex items-center justify-between gap-2">
             <div className="flex items-center gap-1.5">
-              <span className="h-3.5 w-3.5 rounded-full border border-[#D4C5B3] bg-[#F5EDE2]" />
-              <span className="h-3.5 w-3.5 rounded-full border-2 border-[#1D1714] bg-[#8E5322]" />
+              <span className="h-3.5 w-3.5 rounded-full border border-[#D4D4D4] bg-[#F5EDE2]" />
+              <span className="h-3.5 w-3.5 rounded-full border-2 border-[#0D0D0D] bg-[#8E5322]" />
               <span className="h-3.5 w-3.5 rounded-full bg-[#B68D4C]" />
-              <span className="h-3.5 w-3.5 rounded-full bg-[#7A2C34]" />
+              <span className="h-3.5 w-3.5 rounded-full bg-[#58222C]" />
             </div>
-            <span className="shrink-0 rounded-full border border-[#E6DDD0] bg-white px-2 py-0.5 font-mono text-[8.5px] font-bold text-[#1D1714]">
-              105 phút · 890.000 ₫
+            <span className="shrink-0 border border-dashed border-[#0D0D0D] bg-[#FAFAFA] px-2 py-0.5 font-mono text-[8.5px] font-bold text-[#0D0D0D]">
+              85p · 740.000 ₫
             </span>
           </div>
         </div>
 
-        <div className="relative col-span-5 overflow-hidden rounded-xl border border-[#E6DDD0]">
+        <div className="relative col-span-5 overflow-hidden border border-dashed border-[#D4D4D4]">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={withBasePath("/images/nha-nail-luxury/lookbook-cateye.webp")}
@@ -647,8 +649,8 @@ function ShowcaseCardVisual({ block }: { block: MarqueeBlock }) {
             decoding="async"
             className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
           />
-          <span className="absolute bottom-2 left-2 rounded-full bg-[#1D1714]/80 px-2 py-0.5 text-[8.5px] font-semibold text-[#FAF6F0] backdrop-blur-sm">
-            Mắt Mèo
+          <span className="absolute bottom-1.5 left-1.5 bg-[#0D0D0D] px-2 py-0.5 font-mono text-[8.5px] font-semibold text-white">
+            #NHA-01
           </span>
         </div>
       </div>

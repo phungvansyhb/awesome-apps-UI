@@ -94,6 +94,40 @@ export interface LookbookSet {
   };
 }
 
+export interface CompletedNailWork {
+  id: string;
+  code: string;
+  title: string;
+  category: "mat-meo" | "ngoc-trai" | "toi-gian";
+  categoryLabel: string;
+  price: number;
+  durationMinutes: number;
+  shapeLabel: string;
+  shadeHex: string;
+  image: string;
+  artistName: string;
+  clientQuote: string;
+  clientName: string;
+  preset: {
+    shapeId: NailShapeId;
+    shadeId: string;
+    frenchTip: FrenchTipOptionId;
+  };
+  recommendedServiceId: string;
+}
+
+export interface SalonTestimonial {
+  id: string;
+  clientName: string;
+  branchName: string;
+  serviceSummary: string;
+  amountSpent: number;
+  rating: string;
+  dateLabel: string;
+  quote: string;
+  workCode: string;
+}
+
 export interface SalonBranch {
   id: string;
   name: string;
@@ -116,10 +150,10 @@ export interface MasterArtist {
 }
 
 export const NAIL_NAV_ITEMS = [
-  { label: "Thử màu móng", href: "#thu-mau" },
-  { label: "Lookbook", href: "#bo-suu-tap" },
-  { label: "Bảng dịch vụ", href: "#bang-dich-vu" },
-  { label: "Đặt lịch VIP", href: "#dat-lich" },
+  { label: "Mẫu đã làm", href: "#san-pham-mau" },
+  { label: "Bảng giá", href: "#bang-dich-vu" },
+  { label: "Thử màu", href: "#thu-mau" },
+  { label: "Đặt lịch", href: "#dat-lich" },
 ];
 
 export const NAIL_SHAPES: NailShape[] = [
@@ -515,6 +549,168 @@ export const LOOKBOOK_SETS: LookbookSet[] = [
       shadeId: "hong-thach-anh-sua",
       frenchTip: "none",
     },
+  },
+];
+
+export const WORK_CATEGORIES: {
+  id: "tat-ca" | CompletedNailWork["category"];
+  label: string;
+}[] = [
+  { id: "tat-ca", label: "Tất cả mẫu (05)" },
+  { id: "mat-meo", label: "Mắt mèo 3D" },
+  { id: "ngoc-trai", label: "Ngọc trai & Sơn thạch" },
+  { id: "toi-gian", label: "Tối giản & French 24K" },
+];
+
+export const COMPLETED_NAIL_WORKS: CompletedNailWork[] = [
+  {
+    id: "work-01",
+    code: "#NHA-01",
+    title: "Mắt Mèo Hổ Phách & Viền Vàng 24K",
+    category: "mat-meo",
+    categoryLabel: "Mắt mèo 3D",
+    price: 740000,
+    durationMinutes: 85,
+    shapeLabel: "Hạnh nhân",
+    shadeHex: "#7F5330",
+    image: "/images/nha-nail-luxury/lookbook-cateye.webp",
+    artistName: "Nguyễn Minh Anh",
+    clientQuote:
+      "Dải ánh sáng nam châm bắt nắng rất sâu, giữ form 4 tuần không bong chân móng.",
+    clientName: "Chị Minh Thư · Thảo Điền",
+    preset: {
+      shapeId: "almond",
+      shadeId: "mat-meo-ho-phach",
+      frenchTip: "gold",
+    },
+    recommendedServiceId: "son-mat-meo-ngoc-trai",
+  },
+  {
+    id: "work-02",
+    code: "#NHA-02",
+    title: "Ngọc Trai Sương Mai & Đầu Ngà Sữa",
+    category: "ngoc-trai",
+    categoryLabel: "Ngọc trai ánh lụa",
+    price: 680000,
+    durationMinutes: 75,
+    shapeLabel: "Vuông bo góc",
+    shadeHex: "#F4ECE4",
+    image: "/images/nha-nail-luxury/lookbook-pearl.webp",
+    artistName: "Trần Thảo Vy",
+    clientQuote:
+      "Làm bộ cô dâu nhẹ nhàng, lên tay sáng hẳn và biểu bì cắt kiểu Nga cực sạch.",
+    clientName: "Chị Khánh Ngọc · Quận 1",
+    preset: {
+      shapeId: "squoval",
+      shadeId: "ngoc-trai-suong-mai",
+      frenchTip: "ivory",
+    },
+    recommendedServiceId: "son-mat-meo-ngoc-trai",
+  },
+  {
+    id: "work-03",
+    code: "#NHA-03",
+    title: "Hồng Thạch Ánh Sữa Tự Nhiên",
+    category: "ngoc-trai",
+    categoryLabel: "Sơn thạch Nhật",
+    price: 520000,
+    durationMinutes: 60,
+    shapeLabel: "Tròn ngắn",
+    shadeHex: "#E8C7C4",
+    image: "/images/nha-nail-luxury/hero-manicure.webp",
+    artistName: "Nguyễn Minh Anh",
+    clientQuote:
+      "Màu thạch trong trẻo, sơn không mùi HEMA nên rất yên tâm suốt thai kỳ.",
+    clientName: "Chị Bảo Châu · Tây Hồ",
+    preset: {
+      shapeId: "short-round",
+      shadeId: "hong-thach-anh-sua",
+      frenchTip: "none",
+    },
+    recommendedServiceId: "son-gel-nhat-hema-free",
+  },
+  {
+    id: "work-04",
+    code: "#NHA-04",
+    title: "Trắng Sứ Pháp & French Siêu Mảnh",
+    category: "toi-gian",
+    categoryLabel: "Tối giản & French",
+    price: 640000,
+    durationMinutes: 75,
+    shapeLabel: "Coffin",
+    shadeHex: "#F2EDE6",
+    image: "/images/nha-nail-luxury/spa-ritual.webp",
+    artistName: "Lê Khánh Linh",
+    clientQuote:
+      "Đường French vẽ tay mảnh đều tăm tắp, kết hợp ủ sáp hoa trà da tay mềm mịn.",
+    clientName: "Chị Thanh Hà · Quận 1",
+    preset: {
+      shapeId: "coffin",
+      shadeId: "trang-su-phap",
+      frenchTip: "gold",
+    },
+    recommendedServiceId: "ve-nghe-thuat-bespoke",
+  },
+  {
+    id: "work-05",
+    code: "#NHA-05",
+    title: "Rêu Trầm Nam Châm & Nối Gel-X",
+    category: "mat-meo",
+    categoryLabel: "Mắt mèo & Gel-X",
+    price: 920000,
+    durationMinutes: 105,
+    shapeLabel: "Nhọn nhẹ",
+    shadeHex: "#39483B",
+    image: "/images/nha-nail-luxury/atelier-interior.webp",
+    artistName: "Trần Thảo Vy",
+    clientQuote:
+      "Nối Gel-X nhẹ như móng thật, tháo ra sau 1 tháng nền móng vẫn dày khỏe.",
+    clientName: "Chị Gia Hân · Thảo Điền",
+    preset: {
+      shapeId: "stiletto",
+      shadeId: "mat-meo-reu-tram",
+      frenchTip: "none",
+    },
+    recommendedServiceId: "noi-mong-gel-x-lua",
+  },
+];
+
+export const SALON_TESTIMONIALS: SalonTestimonial[] = [
+  {
+    id: "review-01",
+    clientName: "Nguyễn Minh Thư",
+    branchName: "Nhã Thảo Điền · TP. Thủ Đức",
+    serviceSummary: "Nền Nga + Mắt Mèo Hổ Phách 3D",
+    amountSpent: 880000,
+    rating: "5.0★",
+    dateLabel: "Đã hoàn thành · 18/11/2026",
+    quote:
+      "Bảng giá niêm yết rõ từng bước trước khi làm, không phát sinh. Bộ mắt mèo #NHA-01 giữ bóng gần 4 tuần vẫn sát chân móng.",
+    workCode: "#NHA-01",
+  },
+  {
+    id: "review-02",
+    clientName: "Trần Khánh Ngọc",
+    branchName: "Nhã Đồng Khởi · Quận 1",
+    serviceSummary: "Sơn Gel Nhật + Ngọc Trai + French Ngà",
+    amountSpent: 680000,
+    rating: "5.0★",
+    dateLabel: "Đã hoàn thành · 22/11/2026",
+    quote:
+      "Không gian yên tĩnh đúng nghĩa, mở túi kềm hấp Autoclave niêm phong ngay trước mặt. Thử màu trên web sao ra tiệm lên tay chuẩn y vậy.",
+    workCode: "#NHA-02",
+  },
+  {
+    id: "review-03",
+    clientName: "Phạm Bảo Châu",
+    branchName: "Nhã Tây Hồ · Hà Nội",
+    serviceSummary: "Sơn Gel Không HEMA + Spa Hoa Trà",
+    amountSpent: 960000,
+    rating: "5.0★",
+    dateLabel: "Đã hoàn thành · 26/11/2026",
+    quote:
+      "Mình đặt khung 15:00 qua web có sẵn mã hẹn và chọn đúng Master Artist. Trà hoa cúc ấm và liệu trình ủ sáp tay chân rất đáng tiền.",
+    workCode: "#NHA-03",
   },
 ];
 
